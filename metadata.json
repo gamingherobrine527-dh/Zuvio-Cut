@@ -1,0 +1,6 @@
+{
+  "name": "Zuvio Cut",
+  "description": "Zero-login mobile-first short-form video and photo editing studio with Smart Template Cloner, built-in AI Lab + JSON Extensions, resizable Spaces overlays, seam transitions, and Break batch MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

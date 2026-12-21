@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">ClipSplit Studio</string>
+
+    <!-- Empty State (Google Flow Style) -->
+    <string name="empty_title">No clips yet.</string>
+    <string name="empty_subtitle">Upload a 16:9 video from your gallery to start editing.</string>
+    <string name="action_upload">Upload</string>
+    <string name="action_browse_files">Files</string>
+    <string name="action_gallery">Gallery</string>
+
+    <!-- Top Bar & Studio Overlays -->
+    <string name="editor_title">ClipSplit Studio</string>
+    <string name="editor_subtitle">Edit your vertical video</string>
+    <string name="action_menu">Studio menu</string>
+    <string name="action_back">Back</string>
+    <string name="action_export">Export</string>
+    <string name="action_change_clip">New Clip</string>
+    <string name="chip_pin_cam">Pin Cam</string>
+    <string name="chip_pin_cams">Pin Cams</string>
+    <string name="chip_manual_select">Manual</string>
+    <string name="chip_facecam">Facecam</string>
+    <string name="chip_main_video">Main video</string>
+    <string name="chip_zoom">Zoom</string>
+    <string name="hint_pinch_drag">Drag to pan • Pinch to zoom</string>
+
+    <!-- Dual Face-Cam Mode Controls -->
+    <string name="mode_one_cam">1 Face-Cam</string>
+    <string name="mode_two_cams">2 Face-Cams</string>
+    <string name="mode_one_cam_short">1 Cam</string>
+    <string name="mode_two_cams_short">2 Cams</string>
+    <string name="layout_side_by_side">Side-by-Side</string>
+    <string name="layout_stacked">Stacked</string>
+    <string name="action_swap_cams">Swap Cams</string>
+    <string name="action_swap_short">Swap</string>
+    <string name="label_cam_1">Cam 1</string>
+    <string name="label_cam_2">Cam 2</string>
+    <string name="label_cam_mode">Face-Cam Mode</string>
+    <string name="label_dual_layout">Top Cam Layout</string>
+    <string name="label_cam_zoom_format">%1$s Zoom</string>
+    <string name="badge_aspect_locked">Aspect Locked</string>
+    <string name="selection_mode_auto">Auto AI</string>
+    <string name="selection_mode_manual">Manual Select</string>
+
+    <!-- AI Status Pills -->
+    <string name="status_ai_detecting">Detecting cam…</string>
+    <string name="status_ai_detecting_dual">Detecting 2 cams…</string>
+    <string name="status_ai_locked">AI Cam</string>
+    <string name="status_ai_locked_dual">AI 2 Cams</string>
+    <string name="status_manual_locked">Pinned</string>
+    <string name="status_ai_retry">Retry AI</string>
+
+    <!-- Timeline -->
+    <string name="timeline_title">Timeline</string>
+    <string name="track_facecam_cd">Facecam video track</string>
+    <string name="track_main_cd">Main video track</string>
+
+    <!-- Bottom Dock -->
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_pin_streamer_cam">Pin Streamer Cam</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_mute">Mute audio</string>
+    <string name="action_unmute">Unmute audio</string>
+
+    <!-- Studio Options / Framing Sheet -->
+    <string name="studio_options_title">Framing &amp; Clip</string>
+    <string name="label_split_ratio">Top Facecam Height</string>
+    <string name="label_main_zoom">Main Video Zoom</string>
+    <string name="action_fit_width">Fit Width</string>
+    <string name="action_reset_framing">Reset Framing</string>
+    <string name="action_ai_redetect">AI Auto-Detect Facecam</string>
+    <string name="action_ai_redetect_dual">AI Auto-Detect 2 Cams</string>
+    <string name="action_import_gallery">Import from Gallery</string>
+    <string name="action_browse_mp4">Browse MP4 Files</string>
+
+    <!-- Pin Streamer Cam Overlay -->
+    <string name="pin_cam_title">Pin Streamer Cam</string>
+    <string name="pin_cams_dual_title">Pin Cam 1 &amp; Cam 2</string>
+    <string name="pin_cam_subtitle">Drag or resize the frame over the streamer\'s webcam, or pick a quick preset.</string>
+    <string name="pin_cams_dual_subtitle">Tap, drag, or draw anywhere to position Cam 1 and Cam 2 with slot aspect lock.</string>
+    <string name="pin_cam_presets_label">QUICK PRESETS</string>
+    <string name="pin_cam_ai_candidates_label">AI DETECTED FACES</string>
+    <string name="action_lock_cam">Lock Cam</string>
+    <string name="action_lock_cams">Lock Cams</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="preset_top_left">Top-Left</string>
+    <string name="preset_top_right">Top-Right</string>
+    <string name="preset_bottom_left">Bottom-Left</string>
+    <string name="preset_bottom_right">Bottom-Right</string>
+    <string name="preset_center">Center</string>
+    <string name="pin_frame_cd">Paused 16:9 frame for selecting streamer facecam</string>
+
+    <!-- Export Bottom Sheet -->
+    <string name="export_sheet_title">Export 9:16 Video</string>
+    <string name="export_sheet_subtitle">Renders the split-screen canvas with original audio into an MP4 saved to your gallery.</string>
+    <string name="export_res_1080_title">1080 × 1920 Full HD</string>
+    <string name="export_res_1080_desc">30fps • 12 Mbps • Best quality for Shorts &amp; Reels</string>
+    <string name="export_res_720_title">720 × 1280 Fast Export</string>
+    <string name="export_res_720_desc">30fps • 6 Mbps • Smaller file &amp; quicker render</string>
+    <string name="action_start_export">Export MP4</string>
+    <string name="action_cancel_export">Cancel Export</string>
+    <string name="action_share_video">Share</string>
+    <string name="action_done">Done</string>
+    <string name="export_complete_title">Video Exported</string>
+    <string name="export_saved_gallery">Saved to Movies/ClipSplit</string>
+    <string name="export_failed_title">Export Failed</string>
+    <string name="action_try_again">Try Again</string>
+</resources>
