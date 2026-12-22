@@ -415,7 +415,8 @@ fun DraggableTextEditDrawer(
                                 },
                                 onOpenTimingPanel = {
                                     showTemplateTimingDialog = true
-                                }
+                                },
+                                onUpdateTextConfig = onUpdateTextConfig
                             )
                         }
 

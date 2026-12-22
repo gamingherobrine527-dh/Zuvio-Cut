@@ -1,0 +1,4731 @@
+﻿{
+    "fonts":  [
+                  {
+                      "path":  "fonts/ACPoppins-Black.ttf",
+                      "name":  "ACPoppins-Black",
+                      "file":  "ACPoppins-Black.ttf"
+                  },
+                  {
+                      "path":  "fonts/ACPoppins-Bold.ttf",
+                      "name":  "ACPoppins-Bold",
+                      "file":  "ACPoppins-Bold.ttf"
+                  },
+                  {
+                      "path":  "fonts/ACPoppins-BoldItalic.ttf",
+                      "name":  "ACPoppins-BoldItalic",
+                      "file":  "ACPoppins-BoldItalic.ttf"
+                  },
+                  {
+                      "path":  "fonts/ACPoppins-ExtraBold.ttf",
+                      "name":  "ACPoppins-ExtraBold",
+                      "file":  "ACPoppins-ExtraBold.ttf"
+                  },
+                  {
+                      "path":  "fonts/ACPoppins-Medium.ttf",
+                      "name":  "ACPoppins-Medium",
+                      "file":  "ACPoppins-Medium.ttf"
+                  },
+                  {
+                      "path":  "fonts/ACPoppins-Regular.ttf",
+                      "name":  "ACPoppins-Regular",
+                      "file":  "ACPoppins-Regular.ttf"
+                  }
+              ],
+    "webp":  [
+                 {
+                     "path":  "WEBP/cards/en/cs-bd-01.webp",
+                     "name":  "cs-bd-01",
+                     "file":  "cs-bd-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-bd-02.webp",
+                     "name":  "cs-bd-02",
+                     "file":  "cs-bd-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-bd-03.webp",
+                     "name":  "cs-bd-03",
+                     "file":  "cs-bd-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-demo-003.webp",
+                     "name":  "cs-demo-003",
+                     "file":  "cs-demo-003.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-dhamaka.webp",
+                     "name":  "cs-dhamaka",
+                     "file":  "cs-dhamaka.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-002-green.webp",
+                     "name":  "cs-done-002-green",
+                     "file":  "cs-done-002-green.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-002-pink.webp",
+                     "name":  "cs-done-002-pink",
+                     "file":  "cs-done-002-pink.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-002-violet.webp",
+                     "name":  "cs-done-002-violet",
+                     "file":  "cs-done-002-violet.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-002-white.webp",
+                     "name":  "cs-done-002-white",
+                     "file":  "cs-done-002-white.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-003.webp",
+                     "name":  "cs-done-003",
+                     "file":  "cs-done-003.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-004.webp",
+                     "name":  "cs-done-004",
+                     "file":  "cs-done-004.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-005.webp",
+                     "name":  "cs-done-005",
+                     "file":  "cs-done-005.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-007.webp",
+                     "name":  "cs-done-007",
+                     "file":  "cs-done-007.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-008.webp",
+                     "name":  "cs-done-008",
+                     "file":  "cs-done-008.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-010.webp",
+                     "name":  "cs-done-010",
+                     "file":  "cs-done-010.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-done-011.webp",
+                     "name":  "cs-done-011",
+                     "file":  "cs-done-011.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ed-block.webp",
+                     "name":  "cs-ed-block",
+                     "file":  "cs-ed-block.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ed-tabloid.webp",
+                     "name":  "cs-ed-tabloid",
+                     "file":  "cs-ed-tabloid.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-01.webp",
+                     "name":  "cs-edi-01",
+                     "file":  "cs-edi-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-02.webp",
+                     "name":  "cs-edi-02",
+                     "file":  "cs-edi-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-03.webp",
+                     "name":  "cs-edi-03",
+                     "file":  "cs-edi-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-04.webp",
+                     "name":  "cs-edi-04",
+                     "file":  "cs-edi-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-05.webp",
+                     "name":  "cs-edi-05",
+                     "file":  "cs-edi-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-06.webp",
+                     "name":  "cs-edi-06",
+                     "file":  "cs-edi-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-07.webp",
+                     "name":  "cs-edi-07",
+                     "file":  "cs-edi-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-08.webp",
+                     "name":  "cs-edi-08",
+                     "file":  "cs-edi-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-09.webp",
+                     "name":  "cs-edi-09",
+                     "file":  "cs-edi-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-10.webp",
+                     "name":  "cs-edi-10",
+                     "file":  "cs-edi-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-11.webp",
+                     "name":  "cs-edi-11",
+                     "file":  "cs-edi-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-12.webp",
+                     "name":  "cs-edi-12",
+                     "file":  "cs-edi-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-13.webp",
+                     "name":  "cs-edi-13",
+                     "file":  "cs-edi-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-14.webp",
+                     "name":  "cs-edi-14",
+                     "file":  "cs-edi-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-15.webp",
+                     "name":  "cs-edi-15",
+                     "file":  "cs-edi-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-16.webp",
+                     "name":  "cs-edi-16",
+                     "file":  "cs-edi-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-17.webp",
+                     "name":  "cs-edi-17",
+                     "file":  "cs-edi-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-18.webp",
+                     "name":  "cs-edi-18",
+                     "file":  "cs-edi-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-19.webp",
+                     "name":  "cs-edi-19",
+                     "file":  "cs-edi-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-20.webp",
+                     "name":  "cs-edi-20",
+                     "file":  "cs-edi-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edi-21.webp",
+                     "name":  "cs-edi-21",
+                     "file":  "cs-edi-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-edn-02.webp",
+                     "name":  "cs-edn-02",
+                     "file":  "cs-edn-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-01.webp",
+                     "name":  "cs-emo-01",
+                     "file":  "cs-emo-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-02.webp",
+                     "name":  "cs-emo-02",
+                     "file":  "cs-emo-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-03.webp",
+                     "name":  "cs-emo-03",
+                     "file":  "cs-emo-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-04.webp",
+                     "name":  "cs-emo-04",
+                     "file":  "cs-emo-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-05.webp",
+                     "name":  "cs-emo-05",
+                     "file":  "cs-emo-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-06.webp",
+                     "name":  "cs-emo-06",
+                     "file":  "cs-emo-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-07.webp",
+                     "name":  "cs-emo-07",
+                     "file":  "cs-emo-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-08.webp",
+                     "name":  "cs-emo-08",
+                     "file":  "cs-emo-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-09.webp",
+                     "name":  "cs-emo-09",
+                     "file":  "cs-emo-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-10.webp",
+                     "name":  "cs-emo-10",
+                     "file":  "cs-emo-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-11.webp",
+                     "name":  "cs-emo-11",
+                     "file":  "cs-emo-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-12.webp",
+                     "name":  "cs-emo-12",
+                     "file":  "cs-emo-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-13.webp",
+                     "name":  "cs-emo-13",
+                     "file":  "cs-emo-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-14.webp",
+                     "name":  "cs-emo-14",
+                     "file":  "cs-emo-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-emo-15.webp",
+                     "name":  "cs-emo-15",
+                     "file":  "cs-emo-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-estate-01.webp",
+                     "name":  "cs-estate-01",
+                     "file":  "cs-estate-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-estate-02.webp",
+                     "name":  "cs-estate-02",
+                     "file":  "cs-estate-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-estate-03.webp",
+                     "name":  "cs-estate-03",
+                     "file":  "cs-estate-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-estate-04.webp",
+                     "name":  "cs-estate-04",
+                     "file":  "cs-estate-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-estate-05.webp",
+                     "name":  "cs-estate-05",
+                     "file":  "cs-estate-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-estate-06.webp",
+                     "name":  "cs-estate-06",
+                     "file":  "cs-estate-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-estate-07.webp",
+                     "name":  "cs-estate-07",
+                     "file":  "cs-estate-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-fx-01.webp",
+                     "name":  "cs-fx-01",
+                     "file":  "cs-fx-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-fx-02.webp",
+                     "name":  "cs-fx-02",
+                     "file":  "cs-fx-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-fx-03.webp",
+                     "name":  "cs-fx-03",
+                     "file":  "cs-fx-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-fx-04.webp",
+                     "name":  "cs-fx-04",
+                     "file":  "cs-fx-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-fx-05.webp",
+                     "name":  "cs-fx-05",
+                     "file":  "cs-fx-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-fx-06.webp",
+                     "name":  "cs-fx-06",
+                     "file":  "cs-fx-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-fx-07.webp",
+                     "name":  "cs-fx-07",
+                     "file":  "cs-fx-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-fx-08.webp",
+                     "name":  "cs-fx-08",
+                     "file":  "cs-fx-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-highlighter.webp",
+                     "name":  "cs-highlighter",
+                     "file":  "cs-highlighter.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-hind-classic.webp",
+                     "name":  "cs-hind-classic",
+                     "file":  "cs-hind-classic.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-hk-01.webp",
+                     "name":  "cs-hk-01",
+                     "file":  "cs-hk-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-hook-01.webp",
+                     "name":  "cs-hook-01",
+                     "file":  "cs-hook-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-kagaz.webp",
+                     "name":  "cs-kagaz",
+                     "file":  "cs-kagaz.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-01.webp",
+                     "name":  "cs-lit-01",
+                     "file":  "cs-lit-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-02.webp",
+                     "name":  "cs-lit-02",
+                     "file":  "cs-lit-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-03.webp",
+                     "name":  "cs-lit-03",
+                     "file":  "cs-lit-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-04.webp",
+                     "name":  "cs-lit-04",
+                     "file":  "cs-lit-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-05.webp",
+                     "name":  "cs-lit-05",
+                     "file":  "cs-lit-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-06.webp",
+                     "name":  "cs-lit-06",
+                     "file":  "cs-lit-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-07.webp",
+                     "name":  "cs-lit-07",
+                     "file":  "cs-lit-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-08.webp",
+                     "name":  "cs-lit-08",
+                     "file":  "cs-lit-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-09.webp",
+                     "name":  "cs-lit-09",
+                     "file":  "cs-lit-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-10.webp",
+                     "name":  "cs-lit-10",
+                     "file":  "cs-lit-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-11.webp",
+                     "name":  "cs-lit-11",
+                     "file":  "cs-lit-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-12.webp",
+                     "name":  "cs-lit-12",
+                     "file":  "cs-lit-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-13.webp",
+                     "name":  "cs-lit-13",
+                     "file":  "cs-lit-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-14.webp",
+                     "name":  "cs-lit-14",
+                     "file":  "cs-lit-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-15.webp",
+                     "name":  "cs-lit-15",
+                     "file":  "cs-lit-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-16.webp",
+                     "name":  "cs-lit-16",
+                     "file":  "cs-lit-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-17.webp",
+                     "name":  "cs-lit-17",
+                     "file":  "cs-lit-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-18.webp",
+                     "name":  "cs-lit-18",
+                     "file":  "cs-lit-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-19.webp",
+                     "name":  "cs-lit-19",
+                     "file":  "cs-lit-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-20.webp",
+                     "name":  "cs-lit-20",
+                     "file":  "cs-lit-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lit-21.webp",
+                     "name":  "cs-lit-21",
+                     "file":  "cs-lit-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-01.webp",
+                     "name":  "cs-lum-01",
+                     "file":  "cs-lum-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-02.webp",
+                     "name":  "cs-lum-02",
+                     "file":  "cs-lum-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-03.webp",
+                     "name":  "cs-lum-03",
+                     "file":  "cs-lum-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-04.webp",
+                     "name":  "cs-lum-04",
+                     "file":  "cs-lum-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-05.webp",
+                     "name":  "cs-lum-05",
+                     "file":  "cs-lum-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-06.webp",
+                     "name":  "cs-lum-06",
+                     "file":  "cs-lum-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-07.webp",
+                     "name":  "cs-lum-07",
+                     "file":  "cs-lum-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-08.webp",
+                     "name":  "cs-lum-08",
+                     "file":  "cs-lum-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-09.webp",
+                     "name":  "cs-lum-09",
+                     "file":  "cs-lum-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-10.webp",
+                     "name":  "cs-lum-10",
+                     "file":  "cs-lum-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-11.webp",
+                     "name":  "cs-lum-11",
+                     "file":  "cs-lum-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-12.webp",
+                     "name":  "cs-lum-12",
+                     "file":  "cs-lum-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-14.webp",
+                     "name":  "cs-lum-14",
+                     "file":  "cs-lum-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-15.webp",
+                     "name":  "cs-lum-15",
+                     "file":  "cs-lum-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-16.webp",
+                     "name":  "cs-lum-16",
+                     "file":  "cs-lum-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-17.webp",
+                     "name":  "cs-lum-17",
+                     "file":  "cs-lum-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-18.webp",
+                     "name":  "cs-lum-18",
+                     "file":  "cs-lum-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-19.webp",
+                     "name":  "cs-lum-19",
+                     "file":  "cs-lum-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-20.webp",
+                     "name":  "cs-lum-20",
+                     "file":  "cs-lum-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-21.webp",
+                     "name":  "cs-lum-21",
+                     "file":  "cs-lum-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-22.webp",
+                     "name":  "cs-lum-22",
+                     "file":  "cs-lum-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-23.webp",
+                     "name":  "cs-lum-23",
+                     "file":  "cs-lum-23.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-24.webp",
+                     "name":  "cs-lum-24",
+                     "file":  "cs-lum-24.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-25.webp",
+                     "name":  "cs-lum-25",
+                     "file":  "cs-lum-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-26.webp",
+                     "name":  "cs-lum-26",
+                     "file":  "cs-lum-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-27.webp",
+                     "name":  "cs-lum-27",
+                     "file":  "cs-lum-27.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-28.webp",
+                     "name":  "cs-lum-28",
+                     "file":  "cs-lum-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-29.webp",
+                     "name":  "cs-lum-29",
+                     "file":  "cs-lum-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-30.webp",
+                     "name":  "cs-lum-30",
+                     "file":  "cs-lum-30.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-31.webp",
+                     "name":  "cs-lum-31",
+                     "file":  "cs-lum-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-32.webp",
+                     "name":  "cs-lum-32",
+                     "file":  "cs-lum-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-33.webp",
+                     "name":  "cs-lum-33",
+                     "file":  "cs-lum-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-34.webp",
+                     "name":  "cs-lum-34",
+                     "file":  "cs-lum-34.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-35.webp",
+                     "name":  "cs-lum-35",
+                     "file":  "cs-lum-35.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-36.webp",
+                     "name":  "cs-lum-36",
+                     "file":  "cs-lum-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-37.webp",
+                     "name":  "cs-lum-37",
+                     "file":  "cs-lum-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-38.webp",
+                     "name":  "cs-lum-38",
+                     "file":  "cs-lum-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-39.webp",
+                     "name":  "cs-lum-39",
+                     "file":  "cs-lum-39.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-40.webp",
+                     "name":  "cs-lum-40",
+                     "file":  "cs-lum-40.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-41.webp",
+                     "name":  "cs-lum-41",
+                     "file":  "cs-lum-41.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-42.webp",
+                     "name":  "cs-lum-42",
+                     "file":  "cs-lum-42.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-44.webp",
+                     "name":  "cs-lum-44",
+                     "file":  "cs-lum-44.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-45.webp",
+                     "name":  "cs-lum-45",
+                     "file":  "cs-lum-45.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-46.webp",
+                     "name":  "cs-lum-46",
+                     "file":  "cs-lum-46.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-47.webp",
+                     "name":  "cs-lum-47",
+                     "file":  "cs-lum-47.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-48.webp",
+                     "name":  "cs-lum-48",
+                     "file":  "cs-lum-48.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-49.webp",
+                     "name":  "cs-lum-49",
+                     "file":  "cs-lum-49.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-lum-50.webp",
+                     "name":  "cs-lum-50",
+                     "file":  "cs-lum-50.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-midnight.webp",
+                     "name":  "cs-midnight",
+                     "file":  "cs-midnight.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-01.webp",
+                     "name":  "cs-mx-01",
+                     "file":  "cs-mx-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-02.webp",
+                     "name":  "cs-mx-02",
+                     "file":  "cs-mx-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-03.webp",
+                     "name":  "cs-mx-03",
+                     "file":  "cs-mx-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-04.webp",
+                     "name":  "cs-mx-04",
+                     "file":  "cs-mx-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-05.webp",
+                     "name":  "cs-mx-05",
+                     "file":  "cs-mx-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-06.webp",
+                     "name":  "cs-mx-06",
+                     "file":  "cs-mx-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-07.webp",
+                     "name":  "cs-mx-07",
+                     "file":  "cs-mx-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-08.webp",
+                     "name":  "cs-mx-08",
+                     "file":  "cs-mx-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-09.webp",
+                     "name":  "cs-mx-09",
+                     "file":  "cs-mx-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-10.webp",
+                     "name":  "cs-mx-10",
+                     "file":  "cs-mx-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-11.webp",
+                     "name":  "cs-mx-11",
+                     "file":  "cs-mx-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-12.webp",
+                     "name":  "cs-mx-12",
+                     "file":  "cs-mx-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-13.webp",
+                     "name":  "cs-mx-13",
+                     "file":  "cs-mx-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-14.webp",
+                     "name":  "cs-mx-14",
+                     "file":  "cs-mx-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-15.webp",
+                     "name":  "cs-mx-15",
+                     "file":  "cs-mx-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-16.webp",
+                     "name":  "cs-mx-16",
+                     "file":  "cs-mx-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-17.webp",
+                     "name":  "cs-mx-17",
+                     "file":  "cs-mx-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-18.webp",
+                     "name":  "cs-mx-18",
+                     "file":  "cs-mx-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-19.webp",
+                     "name":  "cs-mx-19",
+                     "file":  "cs-mx-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-mx-20.webp",
+                     "name":  "cs-mx-20",
+                     "file":  "cs-mx-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-p-stomp.webp",
+                     "name":  "cs-p-stomp",
+                     "file":  "cs-p-stomp.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-01.webp",
+                     "name":  "cs-pick-01",
+                     "file":  "cs-pick-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-02.webp",
+                     "name":  "cs-pick-02",
+                     "file":  "cs-pick-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-03.webp",
+                     "name":  "cs-pick-03",
+                     "file":  "cs-pick-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-04.webp",
+                     "name":  "cs-pick-04",
+                     "file":  "cs-pick-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-05.webp",
+                     "name":  "cs-pick-05",
+                     "file":  "cs-pick-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-06.webp",
+                     "name":  "cs-pick-06",
+                     "file":  "cs-pick-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-07.webp",
+                     "name":  "cs-pick-07",
+                     "file":  "cs-pick-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-08.webp",
+                     "name":  "cs-pick-08",
+                     "file":  "cs-pick-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-09.webp",
+                     "name":  "cs-pick-09",
+                     "file":  "cs-pick-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-10.webp",
+                     "name":  "cs-pick-10",
+                     "file":  "cs-pick-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-11.webp",
+                     "name":  "cs-pick-11",
+                     "file":  "cs-pick-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-12.webp",
+                     "name":  "cs-pick-12",
+                     "file":  "cs-pick-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-13.webp",
+                     "name":  "cs-pick-13",
+                     "file":  "cs-pick-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-14.webp",
+                     "name":  "cs-pick-14",
+                     "file":  "cs-pick-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-15.webp",
+                     "name":  "cs-pick-15",
+                     "file":  "cs-pick-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-16.webp",
+                     "name":  "cs-pick-16",
+                     "file":  "cs-pick-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-17.webp",
+                     "name":  "cs-pick-17",
+                     "file":  "cs-pick-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-18.webp",
+                     "name":  "cs-pick-18",
+                     "file":  "cs-pick-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pick-19.webp",
+                     "name":  "cs-pick-19",
+                     "file":  "cs-pick-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-01.webp",
+                     "name":  "cs-pop-01",
+                     "file":  "cs-pop-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-02.webp",
+                     "name":  "cs-pop-02",
+                     "file":  "cs-pop-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-03.webp",
+                     "name":  "cs-pop-03",
+                     "file":  "cs-pop-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-04.webp",
+                     "name":  "cs-pop-04",
+                     "file":  "cs-pop-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-05.webp",
+                     "name":  "cs-pop-05",
+                     "file":  "cs-pop-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-07.webp",
+                     "name":  "cs-pop-07",
+                     "file":  "cs-pop-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-08.webp",
+                     "name":  "cs-pop-08",
+                     "file":  "cs-pop-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-09.webp",
+                     "name":  "cs-pop-09",
+                     "file":  "cs-pop-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-11.webp",
+                     "name":  "cs-pop-11",
+                     "file":  "cs-pop-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-pop-15.webp",
+                     "name":  "cs-pop-15",
+                     "file":  "cs-pop-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-raat-box.webp",
+                     "name":  "cs-raat-box",
+                     "file":  "cs-raat-box.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-saaf.webp",
+                     "name":  "cs-saaf",
+                     "file":  "cs-saaf.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-sig-06.webp",
+                     "name":  "cs-sig-06",
+                     "file":  "cs-sig-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-sig-11.webp",
+                     "name":  "cs-sig-11",
+                     "file":  "cs-sig-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-sig-15.webp",
+                     "name":  "cs-sig-15",
+                     "file":  "cs-sig-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-sig-25.webp",
+                     "name":  "cs-sig-25",
+                     "file":  "cs-sig-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-tk-01.webp",
+                     "name":  "cs-tk-01",
+                     "file":  "cs-tk-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-tk-02.webp",
+                     "name":  "cs-tk-02",
+                     "file":  "cs-tk-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-tk-03.webp",
+                     "name":  "cs-tk-03",
+                     "file":  "cs-tk-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-tk-04.webp",
+                     "name":  "cs-tk-04",
+                     "file":  "cs-tk-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-tk-05.webp",
+                     "name":  "cs-tk-05",
+                     "file":  "cs-tk-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-tk-06.webp",
+                     "name":  "cs-tk-06",
+                     "file":  "cs-tk-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-tk-07.webp",
+                     "name":  "cs-tk-07",
+                     "file":  "cs-tk-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-01.webp",
+                     "name":  "cs-trend-01",
+                     "file":  "cs-trend-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-02.webp",
+                     "name":  "cs-trend-02",
+                     "file":  "cs-trend-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-03.webp",
+                     "name":  "cs-trend-03",
+                     "file":  "cs-trend-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-04.webp",
+                     "name":  "cs-trend-04",
+                     "file":  "cs-trend-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-05.webp",
+                     "name":  "cs-trend-05",
+                     "file":  "cs-trend-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-06.webp",
+                     "name":  "cs-trend-06",
+                     "file":  "cs-trend-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-07.webp",
+                     "name":  "cs-trend-07",
+                     "file":  "cs-trend-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-08.webp",
+                     "name":  "cs-trend-08",
+                     "file":  "cs-trend-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-10.webp",
+                     "name":  "cs-trend-10",
+                     "file":  "cs-trend-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-11.webp",
+                     "name":  "cs-trend-11",
+                     "file":  "cs-trend-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-12.webp",
+                     "name":  "cs-trend-12",
+                     "file":  "cs-trend-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-13.webp",
+                     "name":  "cs-trend-13",
+                     "file":  "cs-trend-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-14.webp",
+                     "name":  "cs-trend-14",
+                     "file":  "cs-trend-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-trend-16.webp",
+                     "name":  "cs-trend-16",
+                     "file":  "cs-trend-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-01.webp",
+                     "name":  "cs-type-01",
+                     "file":  "cs-type-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-02.webp",
+                     "name":  "cs-type-02",
+                     "file":  "cs-type-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-03.webp",
+                     "name":  "cs-type-03",
+                     "file":  "cs-type-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-04.webp",
+                     "name":  "cs-type-04",
+                     "file":  "cs-type-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-05.webp",
+                     "name":  "cs-type-05",
+                     "file":  "cs-type-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-06.webp",
+                     "name":  "cs-type-06",
+                     "file":  "cs-type-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-07.webp",
+                     "name":  "cs-type-07",
+                     "file":  "cs-type-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-08.webp",
+                     "name":  "cs-type-08",
+                     "file":  "cs-type-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-09.webp",
+                     "name":  "cs-type-09",
+                     "file":  "cs-type-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-10.webp",
+                     "name":  "cs-type-10",
+                     "file":  "cs-type-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-11.webp",
+                     "name":  "cs-type-11",
+                     "file":  "cs-type-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-12.webp",
+                     "name":  "cs-type-12",
+                     "file":  "cs-type-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-type-13.webp",
+                     "name":  "cs-type-13",
+                     "file":  "cs-type-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-uchaal.webp",
+                     "name":  "cs-uchaal",
+                     "file":  "cs-uchaal.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-01.webp",
+                     "name":  "cs-ult-01",
+                     "file":  "cs-ult-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-02.webp",
+                     "name":  "cs-ult-02",
+                     "file":  "cs-ult-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-05.webp",
+                     "name":  "cs-ult-05",
+                     "file":  "cs-ult-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-08.webp",
+                     "name":  "cs-ult-08",
+                     "file":  "cs-ult-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-09.webp",
+                     "name":  "cs-ult-09",
+                     "file":  "cs-ult-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-10.webp",
+                     "name":  "cs-ult-10",
+                     "file":  "cs-ult-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-11.webp",
+                     "name":  "cs-ult-11",
+                     "file":  "cs-ult-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-12.webp",
+                     "name":  "cs-ult-12",
+                     "file":  "cs-ult-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-13.webp",
+                     "name":  "cs-ult-13",
+                     "file":  "cs-ult-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-14.webp",
+                     "name":  "cs-ult-14",
+                     "file":  "cs-ult-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-15.webp",
+                     "name":  "cs-ult-15",
+                     "file":  "cs-ult-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-17.webp",
+                     "name":  "cs-ult-17",
+                     "file":  "cs-ult-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-18.webp",
+                     "name":  "cs-ult-18",
+                     "file":  "cs-ult-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-20.webp",
+                     "name":  "cs-ult-20",
+                     "file":  "cs-ult-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-21.webp",
+                     "name":  "cs-ult-21",
+                     "file":  "cs-ult-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-22.webp",
+                     "name":  "cs-ult-22",
+                     "file":  "cs-ult-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-23.webp",
+                     "name":  "cs-ult-23",
+                     "file":  "cs-ult-23.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-26.webp",
+                     "name":  "cs-ult-26",
+                     "file":  "cs-ult-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-27.webp",
+                     "name":  "cs-ult-27",
+                     "file":  "cs-ult-27.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-28.webp",
+                     "name":  "cs-ult-28",
+                     "file":  "cs-ult-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-29.webp",
+                     "name":  "cs-ult-29",
+                     "file":  "cs-ult-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-30.webp",
+                     "name":  "cs-ult-30",
+                     "file":  "cs-ult-30.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-31.webp",
+                     "name":  "cs-ult-31",
+                     "file":  "cs-ult-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-32.webp",
+                     "name":  "cs-ult-32",
+                     "file":  "cs-ult-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-33.webp",
+                     "name":  "cs-ult-33",
+                     "file":  "cs-ult-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-36.webp",
+                     "name":  "cs-ult-36",
+                     "file":  "cs-ult-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-37.webp",
+                     "name":  "cs-ult-37",
+                     "file":  "cs-ult-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-38.webp",
+                     "name":  "cs-ult-38",
+                     "file":  "cs-ult-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-46.webp",
+                     "name":  "cs-ult-46",
+                     "file":  "cs-ult-46.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-47.webp",
+                     "name":  "cs-ult-47",
+                     "file":  "cs-ult-47.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-ult-49.webp",
+                     "name":  "cs-ult-49",
+                     "file":  "cs-ult-49.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v-orbit.webp",
+                     "name":  "cs-v-orbit",
+                     "file":  "cs-v-orbit.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v-shadow.webp",
+                     "name":  "cs-v-shadow",
+                     "file":  "cs-v-shadow.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-01.webp",
+                     "name":  "cs-v50-01",
+                     "file":  "cs-v50-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-02.webp",
+                     "name":  "cs-v50-02",
+                     "file":  "cs-v50-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-03.webp",
+                     "name":  "cs-v50-03",
+                     "file":  "cs-v50-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-04.webp",
+                     "name":  "cs-v50-04",
+                     "file":  "cs-v50-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-05.webp",
+                     "name":  "cs-v50-05",
+                     "file":  "cs-v50-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-06.webp",
+                     "name":  "cs-v50-06",
+                     "file":  "cs-v50-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-07.webp",
+                     "name":  "cs-v50-07",
+                     "file":  "cs-v50-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-09.webp",
+                     "name":  "cs-v50-09",
+                     "file":  "cs-v50-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-12.webp",
+                     "name":  "cs-v50-12",
+                     "file":  "cs-v50-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-13.webp",
+                     "name":  "cs-v50-13",
+                     "file":  "cs-v50-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-14.webp",
+                     "name":  "cs-v50-14",
+                     "file":  "cs-v50-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-19.webp",
+                     "name":  "cs-v50-19",
+                     "file":  "cs-v50-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-20.webp",
+                     "name":  "cs-v50-20",
+                     "file":  "cs-v50-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-22.webp",
+                     "name":  "cs-v50-22",
+                     "file":  "cs-v50-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-24.webp",
+                     "name":  "cs-v50-24",
+                     "file":  "cs-v50-24.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-25.webp",
+                     "name":  "cs-v50-25",
+                     "file":  "cs-v50-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-26.webp",
+                     "name":  "cs-v50-26",
+                     "file":  "cs-v50-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-28.webp",
+                     "name":  "cs-v50-28",
+                     "file":  "cs-v50-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-29.webp",
+                     "name":  "cs-v50-29",
+                     "file":  "cs-v50-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-31.webp",
+                     "name":  "cs-v50-31",
+                     "file":  "cs-v50-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-32.webp",
+                     "name":  "cs-v50-32",
+                     "file":  "cs-v50-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-33.webp",
+                     "name":  "cs-v50-33",
+                     "file":  "cs-v50-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-35.webp",
+                     "name":  "cs-v50-35",
+                     "file":  "cs-v50-35.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-36.webp",
+                     "name":  "cs-v50-36",
+                     "file":  "cs-v50-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-37.webp",
+                     "name":  "cs-v50-37",
+                     "file":  "cs-v50-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-38.webp",
+                     "name":  "cs-v50-38",
+                     "file":  "cs-v50-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-39.webp",
+                     "name":  "cs-v50-39",
+                     "file":  "cs-v50-39.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-40.webp",
+                     "name":  "cs-v50-40",
+                     "file":  "cs-v50-40.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-41.webp",
+                     "name":  "cs-v50-41",
+                     "file":  "cs-v50-41.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-v50-50.webp",
+                     "name":  "cs-v50-50",
+                     "file":  "cs-v50-50.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/en/cs-wing-02.webp",
+                     "name":  "cs-wing-02",
+                     "file":  "cs-wing-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-bd-01.webp",
+                     "name":  "cs-bd-01",
+                     "file":  "cs-bd-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-bd-02.webp",
+                     "name":  "cs-bd-02",
+                     "file":  "cs-bd-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-bd-03.webp",
+                     "name":  "cs-bd-03",
+                     "file":  "cs-bd-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-demo-003.webp",
+                     "name":  "cs-demo-003",
+                     "file":  "cs-demo-003.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-dhamaka.webp",
+                     "name":  "cs-dhamaka",
+                     "file":  "cs-dhamaka.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-002-green.webp",
+                     "name":  "cs-done-002-green",
+                     "file":  "cs-done-002-green.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-002-pink.webp",
+                     "name":  "cs-done-002-pink",
+                     "file":  "cs-done-002-pink.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-002-violet.webp",
+                     "name":  "cs-done-002-violet",
+                     "file":  "cs-done-002-violet.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-002-white.webp",
+                     "name":  "cs-done-002-white",
+                     "file":  "cs-done-002-white.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-003.webp",
+                     "name":  "cs-done-003",
+                     "file":  "cs-done-003.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-004.webp",
+                     "name":  "cs-done-004",
+                     "file":  "cs-done-004.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-005.webp",
+                     "name":  "cs-done-005",
+                     "file":  "cs-done-005.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-007.webp",
+                     "name":  "cs-done-007",
+                     "file":  "cs-done-007.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-008.webp",
+                     "name":  "cs-done-008",
+                     "file":  "cs-done-008.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-010.webp",
+                     "name":  "cs-done-010",
+                     "file":  "cs-done-010.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-done-011.webp",
+                     "name":  "cs-done-011",
+                     "file":  "cs-done-011.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ed-block.webp",
+                     "name":  "cs-ed-block",
+                     "file":  "cs-ed-block.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ed-tabloid.webp",
+                     "name":  "cs-ed-tabloid",
+                     "file":  "cs-ed-tabloid.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-01.webp",
+                     "name":  "cs-edi-01",
+                     "file":  "cs-edi-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-02.webp",
+                     "name":  "cs-edi-02",
+                     "file":  "cs-edi-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-03.webp",
+                     "name":  "cs-edi-03",
+                     "file":  "cs-edi-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-04.webp",
+                     "name":  "cs-edi-04",
+                     "file":  "cs-edi-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-05.webp",
+                     "name":  "cs-edi-05",
+                     "file":  "cs-edi-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-06.webp",
+                     "name":  "cs-edi-06",
+                     "file":  "cs-edi-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-07.webp",
+                     "name":  "cs-edi-07",
+                     "file":  "cs-edi-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-08.webp",
+                     "name":  "cs-edi-08",
+                     "file":  "cs-edi-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-09.webp",
+                     "name":  "cs-edi-09",
+                     "file":  "cs-edi-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-10.webp",
+                     "name":  "cs-edi-10",
+                     "file":  "cs-edi-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-11.webp",
+                     "name":  "cs-edi-11",
+                     "file":  "cs-edi-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-12.webp",
+                     "name":  "cs-edi-12",
+                     "file":  "cs-edi-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-13.webp",
+                     "name":  "cs-edi-13",
+                     "file":  "cs-edi-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-14.webp",
+                     "name":  "cs-edi-14",
+                     "file":  "cs-edi-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-15.webp",
+                     "name":  "cs-edi-15",
+                     "file":  "cs-edi-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-16.webp",
+                     "name":  "cs-edi-16",
+                     "file":  "cs-edi-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-17.webp",
+                     "name":  "cs-edi-17",
+                     "file":  "cs-edi-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-18.webp",
+                     "name":  "cs-edi-18",
+                     "file":  "cs-edi-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-19.webp",
+                     "name":  "cs-edi-19",
+                     "file":  "cs-edi-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-20.webp",
+                     "name":  "cs-edi-20",
+                     "file":  "cs-edi-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edi-21.webp",
+                     "name":  "cs-edi-21",
+                     "file":  "cs-edi-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-edn-02.webp",
+                     "name":  "cs-edn-02",
+                     "file":  "cs-edn-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-01.webp",
+                     "name":  "cs-emo-01",
+                     "file":  "cs-emo-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-02.webp",
+                     "name":  "cs-emo-02",
+                     "file":  "cs-emo-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-03.webp",
+                     "name":  "cs-emo-03",
+                     "file":  "cs-emo-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-04.webp",
+                     "name":  "cs-emo-04",
+                     "file":  "cs-emo-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-05.webp",
+                     "name":  "cs-emo-05",
+                     "file":  "cs-emo-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-06.webp",
+                     "name":  "cs-emo-06",
+                     "file":  "cs-emo-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-07.webp",
+                     "name":  "cs-emo-07",
+                     "file":  "cs-emo-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-08.webp",
+                     "name":  "cs-emo-08",
+                     "file":  "cs-emo-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-09.webp",
+                     "name":  "cs-emo-09",
+                     "file":  "cs-emo-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-10.webp",
+                     "name":  "cs-emo-10",
+                     "file":  "cs-emo-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-11.webp",
+                     "name":  "cs-emo-11",
+                     "file":  "cs-emo-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-12.webp",
+                     "name":  "cs-emo-12",
+                     "file":  "cs-emo-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-13.webp",
+                     "name":  "cs-emo-13",
+                     "file":  "cs-emo-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-14.webp",
+                     "name":  "cs-emo-14",
+                     "file":  "cs-emo-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-emo-15.webp",
+                     "name":  "cs-emo-15",
+                     "file":  "cs-emo-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-estate-01.webp",
+                     "name":  "cs-estate-01",
+                     "file":  "cs-estate-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-estate-02.webp",
+                     "name":  "cs-estate-02",
+                     "file":  "cs-estate-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-estate-03.webp",
+                     "name":  "cs-estate-03",
+                     "file":  "cs-estate-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-estate-04.webp",
+                     "name":  "cs-estate-04",
+                     "file":  "cs-estate-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-estate-05.webp",
+                     "name":  "cs-estate-05",
+                     "file":  "cs-estate-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-estate-06.webp",
+                     "name":  "cs-estate-06",
+                     "file":  "cs-estate-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-estate-07.webp",
+                     "name":  "cs-estate-07",
+                     "file":  "cs-estate-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-fx-01.webp",
+                     "name":  "cs-fx-01",
+                     "file":  "cs-fx-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-fx-02.webp",
+                     "name":  "cs-fx-02",
+                     "file":  "cs-fx-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-fx-03.webp",
+                     "name":  "cs-fx-03",
+                     "file":  "cs-fx-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-fx-04.webp",
+                     "name":  "cs-fx-04",
+                     "file":  "cs-fx-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-fx-05.webp",
+                     "name":  "cs-fx-05",
+                     "file":  "cs-fx-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-fx-06.webp",
+                     "name":  "cs-fx-06",
+                     "file":  "cs-fx-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-fx-07.webp",
+                     "name":  "cs-fx-07",
+                     "file":  "cs-fx-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-fx-08.webp",
+                     "name":  "cs-fx-08",
+                     "file":  "cs-fx-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-highlighter.webp",
+                     "name":  "cs-highlighter",
+                     "file":  "cs-highlighter.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-hind-classic.webp",
+                     "name":  "cs-hind-classic",
+                     "file":  "cs-hind-classic.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-hk-01.webp",
+                     "name":  "cs-hk-01",
+                     "file":  "cs-hk-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-hook-01.webp",
+                     "name":  "cs-hook-01",
+                     "file":  "cs-hook-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-kagaz.webp",
+                     "name":  "cs-kagaz",
+                     "file":  "cs-kagaz.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-01.webp",
+                     "name":  "cs-lit-01",
+                     "file":  "cs-lit-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-02.webp",
+                     "name":  "cs-lit-02",
+                     "file":  "cs-lit-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-03.webp",
+                     "name":  "cs-lit-03",
+                     "file":  "cs-lit-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-04.webp",
+                     "name":  "cs-lit-04",
+                     "file":  "cs-lit-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-05.webp",
+                     "name":  "cs-lit-05",
+                     "file":  "cs-lit-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-06.webp",
+                     "name":  "cs-lit-06",
+                     "file":  "cs-lit-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-07.webp",
+                     "name":  "cs-lit-07",
+                     "file":  "cs-lit-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-08.webp",
+                     "name":  "cs-lit-08",
+                     "file":  "cs-lit-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-09.webp",
+                     "name":  "cs-lit-09",
+                     "file":  "cs-lit-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-10.webp",
+                     "name":  "cs-lit-10",
+                     "file":  "cs-lit-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-11.webp",
+                     "name":  "cs-lit-11",
+                     "file":  "cs-lit-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-12.webp",
+                     "name":  "cs-lit-12",
+                     "file":  "cs-lit-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-13.webp",
+                     "name":  "cs-lit-13",
+                     "file":  "cs-lit-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-14.webp",
+                     "name":  "cs-lit-14",
+                     "file":  "cs-lit-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-15.webp",
+                     "name":  "cs-lit-15",
+                     "file":  "cs-lit-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-16.webp",
+                     "name":  "cs-lit-16",
+                     "file":  "cs-lit-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-17.webp",
+                     "name":  "cs-lit-17",
+                     "file":  "cs-lit-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-18.webp",
+                     "name":  "cs-lit-18",
+                     "file":  "cs-lit-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-19.webp",
+                     "name":  "cs-lit-19",
+                     "file":  "cs-lit-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-20.webp",
+                     "name":  "cs-lit-20",
+                     "file":  "cs-lit-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lit-21.webp",
+                     "name":  "cs-lit-21",
+                     "file":  "cs-lit-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-01.webp",
+                     "name":  "cs-lum-01",
+                     "file":  "cs-lum-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-02.webp",
+                     "name":  "cs-lum-02",
+                     "file":  "cs-lum-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-03.webp",
+                     "name":  "cs-lum-03",
+                     "file":  "cs-lum-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-04.webp",
+                     "name":  "cs-lum-04",
+                     "file":  "cs-lum-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-05.webp",
+                     "name":  "cs-lum-05",
+                     "file":  "cs-lum-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-06.webp",
+                     "name":  "cs-lum-06",
+                     "file":  "cs-lum-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-07.webp",
+                     "name":  "cs-lum-07",
+                     "file":  "cs-lum-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-08.webp",
+                     "name":  "cs-lum-08",
+                     "file":  "cs-lum-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-09.webp",
+                     "name":  "cs-lum-09",
+                     "file":  "cs-lum-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-10.webp",
+                     "name":  "cs-lum-10",
+                     "file":  "cs-lum-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-11.webp",
+                     "name":  "cs-lum-11",
+                     "file":  "cs-lum-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-12.webp",
+                     "name":  "cs-lum-12",
+                     "file":  "cs-lum-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-14.webp",
+                     "name":  "cs-lum-14",
+                     "file":  "cs-lum-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-15.webp",
+                     "name":  "cs-lum-15",
+                     "file":  "cs-lum-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-16.webp",
+                     "name":  "cs-lum-16",
+                     "file":  "cs-lum-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-17.webp",
+                     "name":  "cs-lum-17",
+                     "file":  "cs-lum-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-18.webp",
+                     "name":  "cs-lum-18",
+                     "file":  "cs-lum-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-19.webp",
+                     "name":  "cs-lum-19",
+                     "file":  "cs-lum-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-20.webp",
+                     "name":  "cs-lum-20",
+                     "file":  "cs-lum-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-21.webp",
+                     "name":  "cs-lum-21",
+                     "file":  "cs-lum-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-22.webp",
+                     "name":  "cs-lum-22",
+                     "file":  "cs-lum-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-23.webp",
+                     "name":  "cs-lum-23",
+                     "file":  "cs-lum-23.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-24.webp",
+                     "name":  "cs-lum-24",
+                     "file":  "cs-lum-24.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-25.webp",
+                     "name":  "cs-lum-25",
+                     "file":  "cs-lum-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-26.webp",
+                     "name":  "cs-lum-26",
+                     "file":  "cs-lum-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-27.webp",
+                     "name":  "cs-lum-27",
+                     "file":  "cs-lum-27.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-28.webp",
+                     "name":  "cs-lum-28",
+                     "file":  "cs-lum-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-29.webp",
+                     "name":  "cs-lum-29",
+                     "file":  "cs-lum-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-30.webp",
+                     "name":  "cs-lum-30",
+                     "file":  "cs-lum-30.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-31.webp",
+                     "name":  "cs-lum-31",
+                     "file":  "cs-lum-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-32.webp",
+                     "name":  "cs-lum-32",
+                     "file":  "cs-lum-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-33.webp",
+                     "name":  "cs-lum-33",
+                     "file":  "cs-lum-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-34.webp",
+                     "name":  "cs-lum-34",
+                     "file":  "cs-lum-34.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-35.webp",
+                     "name":  "cs-lum-35",
+                     "file":  "cs-lum-35.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-36.webp",
+                     "name":  "cs-lum-36",
+                     "file":  "cs-lum-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-37.webp",
+                     "name":  "cs-lum-37",
+                     "file":  "cs-lum-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-38.webp",
+                     "name":  "cs-lum-38",
+                     "file":  "cs-lum-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-39.webp",
+                     "name":  "cs-lum-39",
+                     "file":  "cs-lum-39.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-40.webp",
+                     "name":  "cs-lum-40",
+                     "file":  "cs-lum-40.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-41.webp",
+                     "name":  "cs-lum-41",
+                     "file":  "cs-lum-41.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-42.webp",
+                     "name":  "cs-lum-42",
+                     "file":  "cs-lum-42.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-44.webp",
+                     "name":  "cs-lum-44",
+                     "file":  "cs-lum-44.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-45.webp",
+                     "name":  "cs-lum-45",
+                     "file":  "cs-lum-45.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-46.webp",
+                     "name":  "cs-lum-46",
+                     "file":  "cs-lum-46.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-47.webp",
+                     "name":  "cs-lum-47",
+                     "file":  "cs-lum-47.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-48.webp",
+                     "name":  "cs-lum-48",
+                     "file":  "cs-lum-48.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-49.webp",
+                     "name":  "cs-lum-49",
+                     "file":  "cs-lum-49.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-lum-50.webp",
+                     "name":  "cs-lum-50",
+                     "file":  "cs-lum-50.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-midnight.webp",
+                     "name":  "cs-midnight",
+                     "file":  "cs-midnight.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-01.webp",
+                     "name":  "cs-mx-01",
+                     "file":  "cs-mx-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-02.webp",
+                     "name":  "cs-mx-02",
+                     "file":  "cs-mx-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-03.webp",
+                     "name":  "cs-mx-03",
+                     "file":  "cs-mx-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-04.webp",
+                     "name":  "cs-mx-04",
+                     "file":  "cs-mx-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-05.webp",
+                     "name":  "cs-mx-05",
+                     "file":  "cs-mx-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-06.webp",
+                     "name":  "cs-mx-06",
+                     "file":  "cs-mx-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-07.webp",
+                     "name":  "cs-mx-07",
+                     "file":  "cs-mx-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-08.webp",
+                     "name":  "cs-mx-08",
+                     "file":  "cs-mx-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-09.webp",
+                     "name":  "cs-mx-09",
+                     "file":  "cs-mx-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-10.webp",
+                     "name":  "cs-mx-10",
+                     "file":  "cs-mx-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-11.webp",
+                     "name":  "cs-mx-11",
+                     "file":  "cs-mx-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-12.webp",
+                     "name":  "cs-mx-12",
+                     "file":  "cs-mx-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-13.webp",
+                     "name":  "cs-mx-13",
+                     "file":  "cs-mx-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-14.webp",
+                     "name":  "cs-mx-14",
+                     "file":  "cs-mx-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-15.webp",
+                     "name":  "cs-mx-15",
+                     "file":  "cs-mx-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-16.webp",
+                     "name":  "cs-mx-16",
+                     "file":  "cs-mx-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-17.webp",
+                     "name":  "cs-mx-17",
+                     "file":  "cs-mx-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-18.webp",
+                     "name":  "cs-mx-18",
+                     "file":  "cs-mx-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-19.webp",
+                     "name":  "cs-mx-19",
+                     "file":  "cs-mx-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-mx-20.webp",
+                     "name":  "cs-mx-20",
+                     "file":  "cs-mx-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-p-stomp.webp",
+                     "name":  "cs-p-stomp",
+                     "file":  "cs-p-stomp.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-01.webp",
+                     "name":  "cs-pick-01",
+                     "file":  "cs-pick-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-02.webp",
+                     "name":  "cs-pick-02",
+                     "file":  "cs-pick-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-03.webp",
+                     "name":  "cs-pick-03",
+                     "file":  "cs-pick-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-04.webp",
+                     "name":  "cs-pick-04",
+                     "file":  "cs-pick-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-05.webp",
+                     "name":  "cs-pick-05",
+                     "file":  "cs-pick-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-06.webp",
+                     "name":  "cs-pick-06",
+                     "file":  "cs-pick-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-07.webp",
+                     "name":  "cs-pick-07",
+                     "file":  "cs-pick-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-08.webp",
+                     "name":  "cs-pick-08",
+                     "file":  "cs-pick-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-09.webp",
+                     "name":  "cs-pick-09",
+                     "file":  "cs-pick-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-10.webp",
+                     "name":  "cs-pick-10",
+                     "file":  "cs-pick-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-11.webp",
+                     "name":  "cs-pick-11",
+                     "file":  "cs-pick-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-12.webp",
+                     "name":  "cs-pick-12",
+                     "file":  "cs-pick-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-13.webp",
+                     "name":  "cs-pick-13",
+                     "file":  "cs-pick-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-14.webp",
+                     "name":  "cs-pick-14",
+                     "file":  "cs-pick-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-15.webp",
+                     "name":  "cs-pick-15",
+                     "file":  "cs-pick-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-16.webp",
+                     "name":  "cs-pick-16",
+                     "file":  "cs-pick-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-17.webp",
+                     "name":  "cs-pick-17",
+                     "file":  "cs-pick-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-18.webp",
+                     "name":  "cs-pick-18",
+                     "file":  "cs-pick-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pick-19.webp",
+                     "name":  "cs-pick-19",
+                     "file":  "cs-pick-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-01.webp",
+                     "name":  "cs-pop-01",
+                     "file":  "cs-pop-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-02.webp",
+                     "name":  "cs-pop-02",
+                     "file":  "cs-pop-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-03.webp",
+                     "name":  "cs-pop-03",
+                     "file":  "cs-pop-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-04.webp",
+                     "name":  "cs-pop-04",
+                     "file":  "cs-pop-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-05.webp",
+                     "name":  "cs-pop-05",
+                     "file":  "cs-pop-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-07.webp",
+                     "name":  "cs-pop-07",
+                     "file":  "cs-pop-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-08.webp",
+                     "name":  "cs-pop-08",
+                     "file":  "cs-pop-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-09.webp",
+                     "name":  "cs-pop-09",
+                     "file":  "cs-pop-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-11.webp",
+                     "name":  "cs-pop-11",
+                     "file":  "cs-pop-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-pop-15.webp",
+                     "name":  "cs-pop-15",
+                     "file":  "cs-pop-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-raat-box.webp",
+                     "name":  "cs-raat-box",
+                     "file":  "cs-raat-box.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-saaf.webp",
+                     "name":  "cs-saaf",
+                     "file":  "cs-saaf.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-sig-06.webp",
+                     "name":  "cs-sig-06",
+                     "file":  "cs-sig-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-sig-11.webp",
+                     "name":  "cs-sig-11",
+                     "file":  "cs-sig-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-sig-15.webp",
+                     "name":  "cs-sig-15",
+                     "file":  "cs-sig-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-sig-25.webp",
+                     "name":  "cs-sig-25",
+                     "file":  "cs-sig-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-tk-01.webp",
+                     "name":  "cs-tk-01",
+                     "file":  "cs-tk-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-tk-02.webp",
+                     "name":  "cs-tk-02",
+                     "file":  "cs-tk-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-tk-03.webp",
+                     "name":  "cs-tk-03",
+                     "file":  "cs-tk-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-tk-04.webp",
+                     "name":  "cs-tk-04",
+                     "file":  "cs-tk-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-tk-05.webp",
+                     "name":  "cs-tk-05",
+                     "file":  "cs-tk-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-tk-06.webp",
+                     "name":  "cs-tk-06",
+                     "file":  "cs-tk-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-tk-07.webp",
+                     "name":  "cs-tk-07",
+                     "file":  "cs-tk-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-01.webp",
+                     "name":  "cs-trend-01",
+                     "file":  "cs-trend-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-02.webp",
+                     "name":  "cs-trend-02",
+                     "file":  "cs-trend-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-03.webp",
+                     "name":  "cs-trend-03",
+                     "file":  "cs-trend-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-04.webp",
+                     "name":  "cs-trend-04",
+                     "file":  "cs-trend-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-05.webp",
+                     "name":  "cs-trend-05",
+                     "file":  "cs-trend-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-06.webp",
+                     "name":  "cs-trend-06",
+                     "file":  "cs-trend-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-07.webp",
+                     "name":  "cs-trend-07",
+                     "file":  "cs-trend-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-08.webp",
+                     "name":  "cs-trend-08",
+                     "file":  "cs-trend-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-10.webp",
+                     "name":  "cs-trend-10",
+                     "file":  "cs-trend-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-11.webp",
+                     "name":  "cs-trend-11",
+                     "file":  "cs-trend-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-12.webp",
+                     "name":  "cs-trend-12",
+                     "file":  "cs-trend-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-13.webp",
+                     "name":  "cs-trend-13",
+                     "file":  "cs-trend-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-14.webp",
+                     "name":  "cs-trend-14",
+                     "file":  "cs-trend-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-trend-16.webp",
+                     "name":  "cs-trend-16",
+                     "file":  "cs-trend-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-01.webp",
+                     "name":  "cs-type-01",
+                     "file":  "cs-type-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-02.webp",
+                     "name":  "cs-type-02",
+                     "file":  "cs-type-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-03.webp",
+                     "name":  "cs-type-03",
+                     "file":  "cs-type-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-04.webp",
+                     "name":  "cs-type-04",
+                     "file":  "cs-type-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-05.webp",
+                     "name":  "cs-type-05",
+                     "file":  "cs-type-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-06.webp",
+                     "name":  "cs-type-06",
+                     "file":  "cs-type-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-07.webp",
+                     "name":  "cs-type-07",
+                     "file":  "cs-type-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-08.webp",
+                     "name":  "cs-type-08",
+                     "file":  "cs-type-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-09.webp",
+                     "name":  "cs-type-09",
+                     "file":  "cs-type-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-10.webp",
+                     "name":  "cs-type-10",
+                     "file":  "cs-type-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-11.webp",
+                     "name":  "cs-type-11",
+                     "file":  "cs-type-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-12.webp",
+                     "name":  "cs-type-12",
+                     "file":  "cs-type-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-type-13.webp",
+                     "name":  "cs-type-13",
+                     "file":  "cs-type-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-uchaal.webp",
+                     "name":  "cs-uchaal",
+                     "file":  "cs-uchaal.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-01.webp",
+                     "name":  "cs-ult-01",
+                     "file":  "cs-ult-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-02.webp",
+                     "name":  "cs-ult-02",
+                     "file":  "cs-ult-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-05.webp",
+                     "name":  "cs-ult-05",
+                     "file":  "cs-ult-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-08.webp",
+                     "name":  "cs-ult-08",
+                     "file":  "cs-ult-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-09.webp",
+                     "name":  "cs-ult-09",
+                     "file":  "cs-ult-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-10.webp",
+                     "name":  "cs-ult-10",
+                     "file":  "cs-ult-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-11.webp",
+                     "name":  "cs-ult-11",
+                     "file":  "cs-ult-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-12.webp",
+                     "name":  "cs-ult-12",
+                     "file":  "cs-ult-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-13.webp",
+                     "name":  "cs-ult-13",
+                     "file":  "cs-ult-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-14.webp",
+                     "name":  "cs-ult-14",
+                     "file":  "cs-ult-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-15.webp",
+                     "name":  "cs-ult-15",
+                     "file":  "cs-ult-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-17.webp",
+                     "name":  "cs-ult-17",
+                     "file":  "cs-ult-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-18.webp",
+                     "name":  "cs-ult-18",
+                     "file":  "cs-ult-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-20.webp",
+                     "name":  "cs-ult-20",
+                     "file":  "cs-ult-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-21.webp",
+                     "name":  "cs-ult-21",
+                     "file":  "cs-ult-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-22.webp",
+                     "name":  "cs-ult-22",
+                     "file":  "cs-ult-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-23.webp",
+                     "name":  "cs-ult-23",
+                     "file":  "cs-ult-23.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-26.webp",
+                     "name":  "cs-ult-26",
+                     "file":  "cs-ult-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-27.webp",
+                     "name":  "cs-ult-27",
+                     "file":  "cs-ult-27.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-28.webp",
+                     "name":  "cs-ult-28",
+                     "file":  "cs-ult-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-29.webp",
+                     "name":  "cs-ult-29",
+                     "file":  "cs-ult-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-30.webp",
+                     "name":  "cs-ult-30",
+                     "file":  "cs-ult-30.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-31.webp",
+                     "name":  "cs-ult-31",
+                     "file":  "cs-ult-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-32.webp",
+                     "name":  "cs-ult-32",
+                     "file":  "cs-ult-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-33.webp",
+                     "name":  "cs-ult-33",
+                     "file":  "cs-ult-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-36.webp",
+                     "name":  "cs-ult-36",
+                     "file":  "cs-ult-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-37.webp",
+                     "name":  "cs-ult-37",
+                     "file":  "cs-ult-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-38.webp",
+                     "name":  "cs-ult-38",
+                     "file":  "cs-ult-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-46.webp",
+                     "name":  "cs-ult-46",
+                     "file":  "cs-ult-46.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-47.webp",
+                     "name":  "cs-ult-47",
+                     "file":  "cs-ult-47.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-ult-49.webp",
+                     "name":  "cs-ult-49",
+                     "file":  "cs-ult-49.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v-orbit.webp",
+                     "name":  "cs-v-orbit",
+                     "file":  "cs-v-orbit.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v-shadow.webp",
+                     "name":  "cs-v-shadow",
+                     "file":  "cs-v-shadow.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-01.webp",
+                     "name":  "cs-v50-01",
+                     "file":  "cs-v50-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-02.webp",
+                     "name":  "cs-v50-02",
+                     "file":  "cs-v50-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-03.webp",
+                     "name":  "cs-v50-03",
+                     "file":  "cs-v50-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-04.webp",
+                     "name":  "cs-v50-04",
+                     "file":  "cs-v50-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-05.webp",
+                     "name":  "cs-v50-05",
+                     "file":  "cs-v50-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-06.webp",
+                     "name":  "cs-v50-06",
+                     "file":  "cs-v50-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-07.webp",
+                     "name":  "cs-v50-07",
+                     "file":  "cs-v50-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-09.webp",
+                     "name":  "cs-v50-09",
+                     "file":  "cs-v50-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-12.webp",
+                     "name":  "cs-v50-12",
+                     "file":  "cs-v50-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-13.webp",
+                     "name":  "cs-v50-13",
+                     "file":  "cs-v50-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-14.webp",
+                     "name":  "cs-v50-14",
+                     "file":  "cs-v50-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-19.webp",
+                     "name":  "cs-v50-19",
+                     "file":  "cs-v50-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-20.webp",
+                     "name":  "cs-v50-20",
+                     "file":  "cs-v50-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-22.webp",
+                     "name":  "cs-v50-22",
+                     "file":  "cs-v50-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-24.webp",
+                     "name":  "cs-v50-24",
+                     "file":  "cs-v50-24.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-25.webp",
+                     "name":  "cs-v50-25",
+                     "file":  "cs-v50-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-26.webp",
+                     "name":  "cs-v50-26",
+                     "file":  "cs-v50-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-28.webp",
+                     "name":  "cs-v50-28",
+                     "file":  "cs-v50-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-29.webp",
+                     "name":  "cs-v50-29",
+                     "file":  "cs-v50-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-31.webp",
+                     "name":  "cs-v50-31",
+                     "file":  "cs-v50-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-32.webp",
+                     "name":  "cs-v50-32",
+                     "file":  "cs-v50-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-33.webp",
+                     "name":  "cs-v50-33",
+                     "file":  "cs-v50-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-35.webp",
+                     "name":  "cs-v50-35",
+                     "file":  "cs-v50-35.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-36.webp",
+                     "name":  "cs-v50-36",
+                     "file":  "cs-v50-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-37.webp",
+                     "name":  "cs-v50-37",
+                     "file":  "cs-v50-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-38.webp",
+                     "name":  "cs-v50-38",
+                     "file":  "cs-v50-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-39.webp",
+                     "name":  "cs-v50-39",
+                     "file":  "cs-v50-39.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-40.webp",
+                     "name":  "cs-v50-40",
+                     "file":  "cs-v50-40.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-41.webp",
+                     "name":  "cs-v50-41",
+                     "file":  "cs-v50-41.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-v50-50.webp",
+                     "name":  "cs-v50-50",
+                     "file":  "cs-v50-50.webp"
+                 },
+                 {
+                     "path":  "WEBP/cards/hi/cs-wing-02.webp",
+                     "name":  "cs-wing-02",
+                     "file":  "cs-wing-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/emo-01-still.webp",
+                     "name":  "emo-01-still",
+                     "file":  "emo-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/emo-01.webp",
+                     "name":  "emo-01",
+                     "file":  "emo-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lit-12-still.webp",
+                     "name":  "lit-12-still",
+                     "file":  "lit-12-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lit-12.webp",
+                     "name":  "lit-12",
+                     "file":  "lit-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lum-01-still.webp",
+                     "name":  "lum-01-still",
+                     "file":  "lum-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lum-01.webp",
+                     "name":  "lum-01",
+                     "file":  "lum-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lum-07-still.webp",
+                     "name":  "lum-07-still",
+                     "file":  "lum-07-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lum-07.webp",
+                     "name":  "lum-07",
+                     "file":  "lum-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lum-12-still.webp",
+                     "name":  "lum-12-still",
+                     "file":  "lum-12-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lum-12.webp",
+                     "name":  "lum-12",
+                     "file":  "lum-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lum-19-still.webp",
+                     "name":  "lum-19-still",
+                     "file":  "lum-19-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/lum-19.webp",
+                     "name":  "lum-19",
+                     "file":  "lum-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/mx-04-still.webp",
+                     "name":  "mx-04-still",
+                     "file":  "mx-04-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/mx-04.webp",
+                     "name":  "mx-04",
+                     "file":  "mx-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/pick-01-still.webp",
+                     "name":  "pick-01-still",
+                     "file":  "pick-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/pick-01.webp",
+                     "name":  "pick-01",
+                     "file":  "pick-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/type-01-still.webp",
+                     "name":  "type-01-still",
+                     "file":  "type-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/type-01.webp",
+                     "name":  "type-01",
+                     "file":  "type-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/ult-01-still.webp",
+                     "name":  "ult-01-still",
+                     "file":  "ult-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/ult-01.webp",
+                     "name":  "ult-01",
+                     "file":  "ult-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/ult-23-still.webp",
+                     "name":  "ult-23-still",
+                     "file":  "ult-23-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/ult-23.webp",
+                     "name":  "ult-23",
+                     "file":  "ult-23.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/v50-22-still.webp",
+                     "name":  "v50-22-still",
+                     "file":  "v50-22-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/v50-22.webp",
+                     "name":  "v50-22",
+                     "file":  "v50-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/v50-40-still.webp",
+                     "name":  "v50-40-still",
+                     "file":  "v50-40-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/v50-40.webp",
+                     "name":  "v50-40",
+                     "file":  "v50-40.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-bd-01.webp",
+                     "name":  "cs-bd-01",
+                     "file":  "cs-bd-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-bd-02.webp",
+                     "name":  "cs-bd-02",
+                     "file":  "cs-bd-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-bd-03.webp",
+                     "name":  "cs-bd-03",
+                     "file":  "cs-bd-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-demo-003.webp",
+                     "name":  "cs-demo-003",
+                     "file":  "cs-demo-003.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-dhamaka.webp",
+                     "name":  "cs-dhamaka",
+                     "file":  "cs-dhamaka.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-002-green.webp",
+                     "name":  "cs-done-002-green",
+                     "file":  "cs-done-002-green.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-002-pink.webp",
+                     "name":  "cs-done-002-pink",
+                     "file":  "cs-done-002-pink.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-002-violet.webp",
+                     "name":  "cs-done-002-violet",
+                     "file":  "cs-done-002-violet.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-002-white.webp",
+                     "name":  "cs-done-002-white",
+                     "file":  "cs-done-002-white.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-003.webp",
+                     "name":  "cs-done-003",
+                     "file":  "cs-done-003.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-004.webp",
+                     "name":  "cs-done-004",
+                     "file":  "cs-done-004.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-005.webp",
+                     "name":  "cs-done-005",
+                     "file":  "cs-done-005.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-007.webp",
+                     "name":  "cs-done-007",
+                     "file":  "cs-done-007.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-008.webp",
+                     "name":  "cs-done-008",
+                     "file":  "cs-done-008.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-010.webp",
+                     "name":  "cs-done-010",
+                     "file":  "cs-done-010.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-done-011.webp",
+                     "name":  "cs-done-011",
+                     "file":  "cs-done-011.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ed-block.webp",
+                     "name":  "cs-ed-block",
+                     "file":  "cs-ed-block.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ed-tabloid.webp",
+                     "name":  "cs-ed-tabloid",
+                     "file":  "cs-ed-tabloid.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-01.webp",
+                     "name":  "cs-edi-01",
+                     "file":  "cs-edi-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-02.webp",
+                     "name":  "cs-edi-02",
+                     "file":  "cs-edi-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-03.webp",
+                     "name":  "cs-edi-03",
+                     "file":  "cs-edi-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-04.webp",
+                     "name":  "cs-edi-04",
+                     "file":  "cs-edi-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-05.webp",
+                     "name":  "cs-edi-05",
+                     "file":  "cs-edi-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-06.webp",
+                     "name":  "cs-edi-06",
+                     "file":  "cs-edi-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-07.webp",
+                     "name":  "cs-edi-07",
+                     "file":  "cs-edi-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-08.webp",
+                     "name":  "cs-edi-08",
+                     "file":  "cs-edi-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-09.webp",
+                     "name":  "cs-edi-09",
+                     "file":  "cs-edi-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-10.webp",
+                     "name":  "cs-edi-10",
+                     "file":  "cs-edi-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-11.webp",
+                     "name":  "cs-edi-11",
+                     "file":  "cs-edi-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-12.webp",
+                     "name":  "cs-edi-12",
+                     "file":  "cs-edi-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-13.webp",
+                     "name":  "cs-edi-13",
+                     "file":  "cs-edi-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-14.webp",
+                     "name":  "cs-edi-14",
+                     "file":  "cs-edi-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-15.webp",
+                     "name":  "cs-edi-15",
+                     "file":  "cs-edi-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-16.webp",
+                     "name":  "cs-edi-16",
+                     "file":  "cs-edi-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-17.webp",
+                     "name":  "cs-edi-17",
+                     "file":  "cs-edi-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-18.webp",
+                     "name":  "cs-edi-18",
+                     "file":  "cs-edi-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-19.webp",
+                     "name":  "cs-edi-19",
+                     "file":  "cs-edi-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-20.webp",
+                     "name":  "cs-edi-20",
+                     "file":  "cs-edi-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edi-21.webp",
+                     "name":  "cs-edi-21",
+                     "file":  "cs-edi-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-edn-02.webp",
+                     "name":  "cs-edn-02",
+                     "file":  "cs-edn-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-02.webp",
+                     "name":  "cs-emo-02",
+                     "file":  "cs-emo-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-03.webp",
+                     "name":  "cs-emo-03",
+                     "file":  "cs-emo-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-04.webp",
+                     "name":  "cs-emo-04",
+                     "file":  "cs-emo-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-05.webp",
+                     "name":  "cs-emo-05",
+                     "file":  "cs-emo-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-06.webp",
+                     "name":  "cs-emo-06",
+                     "file":  "cs-emo-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-07.webp",
+                     "name":  "cs-emo-07",
+                     "file":  "cs-emo-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-08.webp",
+                     "name":  "cs-emo-08",
+                     "file":  "cs-emo-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-09.webp",
+                     "name":  "cs-emo-09",
+                     "file":  "cs-emo-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-10.webp",
+                     "name":  "cs-emo-10",
+                     "file":  "cs-emo-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-11.webp",
+                     "name":  "cs-emo-11",
+                     "file":  "cs-emo-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-12.webp",
+                     "name":  "cs-emo-12",
+                     "file":  "cs-emo-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-13.webp",
+                     "name":  "cs-emo-13",
+                     "file":  "cs-emo-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-14.webp",
+                     "name":  "cs-emo-14",
+                     "file":  "cs-emo-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-emo-15.webp",
+                     "name":  "cs-emo-15",
+                     "file":  "cs-emo-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-estate-01.webp",
+                     "name":  "cs-estate-01",
+                     "file":  "cs-estate-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-estate-02.webp",
+                     "name":  "cs-estate-02",
+                     "file":  "cs-estate-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-estate-03.webp",
+                     "name":  "cs-estate-03",
+                     "file":  "cs-estate-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-estate-04.webp",
+                     "name":  "cs-estate-04",
+                     "file":  "cs-estate-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-estate-05.webp",
+                     "name":  "cs-estate-05",
+                     "file":  "cs-estate-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-estate-06.webp",
+                     "name":  "cs-estate-06",
+                     "file":  "cs-estate-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-estate-07.webp",
+                     "name":  "cs-estate-07",
+                     "file":  "cs-estate-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-fx-01.webp",
+                     "name":  "cs-fx-01",
+                     "file":  "cs-fx-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-fx-02.webp",
+                     "name":  "cs-fx-02",
+                     "file":  "cs-fx-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-fx-03.webp",
+                     "name":  "cs-fx-03",
+                     "file":  "cs-fx-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-fx-04.webp",
+                     "name":  "cs-fx-04",
+                     "file":  "cs-fx-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-fx-05.webp",
+                     "name":  "cs-fx-05",
+                     "file":  "cs-fx-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-fx-06.webp",
+                     "name":  "cs-fx-06",
+                     "file":  "cs-fx-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-fx-07.webp",
+                     "name":  "cs-fx-07",
+                     "file":  "cs-fx-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-fx-08.webp",
+                     "name":  "cs-fx-08",
+                     "file":  "cs-fx-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-highlighter.webp",
+                     "name":  "cs-highlighter",
+                     "file":  "cs-highlighter.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-hind-classic.webp",
+                     "name":  "cs-hind-classic",
+                     "file":  "cs-hind-classic.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-hk-01.webp",
+                     "name":  "cs-hk-01",
+                     "file":  "cs-hk-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-hook-01.webp",
+                     "name":  "cs-hook-01",
+                     "file":  "cs-hook-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-kagaz.webp",
+                     "name":  "cs-kagaz",
+                     "file":  "cs-kagaz.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-01.webp",
+                     "name":  "cs-lit-01",
+                     "file":  "cs-lit-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-02.webp",
+                     "name":  "cs-lit-02",
+                     "file":  "cs-lit-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-03.webp",
+                     "name":  "cs-lit-03",
+                     "file":  "cs-lit-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-04.webp",
+                     "name":  "cs-lit-04",
+                     "file":  "cs-lit-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-05.webp",
+                     "name":  "cs-lit-05",
+                     "file":  "cs-lit-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-06.webp",
+                     "name":  "cs-lit-06",
+                     "file":  "cs-lit-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-07.webp",
+                     "name":  "cs-lit-07",
+                     "file":  "cs-lit-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-08.webp",
+                     "name":  "cs-lit-08",
+                     "file":  "cs-lit-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-09.webp",
+                     "name":  "cs-lit-09",
+                     "file":  "cs-lit-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-10.webp",
+                     "name":  "cs-lit-10",
+                     "file":  "cs-lit-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-11.webp",
+                     "name":  "cs-lit-11",
+                     "file":  "cs-lit-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-13.webp",
+                     "name":  "cs-lit-13",
+                     "file":  "cs-lit-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-14.webp",
+                     "name":  "cs-lit-14",
+                     "file":  "cs-lit-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-15.webp",
+                     "name":  "cs-lit-15",
+                     "file":  "cs-lit-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-16.webp",
+                     "name":  "cs-lit-16",
+                     "file":  "cs-lit-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-17.webp",
+                     "name":  "cs-lit-17",
+                     "file":  "cs-lit-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-18.webp",
+                     "name":  "cs-lit-18",
+                     "file":  "cs-lit-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-19.webp",
+                     "name":  "cs-lit-19",
+                     "file":  "cs-lit-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-20.webp",
+                     "name":  "cs-lit-20",
+                     "file":  "cs-lit-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lit-21.webp",
+                     "name":  "cs-lit-21",
+                     "file":  "cs-lit-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-02.webp",
+                     "name":  "cs-lum-02",
+                     "file":  "cs-lum-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-03.webp",
+                     "name":  "cs-lum-03",
+                     "file":  "cs-lum-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-04.webp",
+                     "name":  "cs-lum-04",
+                     "file":  "cs-lum-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-05.webp",
+                     "name":  "cs-lum-05",
+                     "file":  "cs-lum-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-06.webp",
+                     "name":  "cs-lum-06",
+                     "file":  "cs-lum-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-08.webp",
+                     "name":  "cs-lum-08",
+                     "file":  "cs-lum-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-09.webp",
+                     "name":  "cs-lum-09",
+                     "file":  "cs-lum-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-10.webp",
+                     "name":  "cs-lum-10",
+                     "file":  "cs-lum-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-11.webp",
+                     "name":  "cs-lum-11",
+                     "file":  "cs-lum-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-14.webp",
+                     "name":  "cs-lum-14",
+                     "file":  "cs-lum-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-15.webp",
+                     "name":  "cs-lum-15",
+                     "file":  "cs-lum-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-16.webp",
+                     "name":  "cs-lum-16",
+                     "file":  "cs-lum-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-17.webp",
+                     "name":  "cs-lum-17",
+                     "file":  "cs-lum-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-18.webp",
+                     "name":  "cs-lum-18",
+                     "file":  "cs-lum-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-20.webp",
+                     "name":  "cs-lum-20",
+                     "file":  "cs-lum-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-21.webp",
+                     "name":  "cs-lum-21",
+                     "file":  "cs-lum-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-22.webp",
+                     "name":  "cs-lum-22",
+                     "file":  "cs-lum-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-23.webp",
+                     "name":  "cs-lum-23",
+                     "file":  "cs-lum-23.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-24.webp",
+                     "name":  "cs-lum-24",
+                     "file":  "cs-lum-24.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-25.webp",
+                     "name":  "cs-lum-25",
+                     "file":  "cs-lum-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-26.webp",
+                     "name":  "cs-lum-26",
+                     "file":  "cs-lum-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-27.webp",
+                     "name":  "cs-lum-27",
+                     "file":  "cs-lum-27.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-28.webp",
+                     "name":  "cs-lum-28",
+                     "file":  "cs-lum-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-29.webp",
+                     "name":  "cs-lum-29",
+                     "file":  "cs-lum-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-30.webp",
+                     "name":  "cs-lum-30",
+                     "file":  "cs-lum-30.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-31.webp",
+                     "name":  "cs-lum-31",
+                     "file":  "cs-lum-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-32.webp",
+                     "name":  "cs-lum-32",
+                     "file":  "cs-lum-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-33.webp",
+                     "name":  "cs-lum-33",
+                     "file":  "cs-lum-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-34.webp",
+                     "name":  "cs-lum-34",
+                     "file":  "cs-lum-34.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-35.webp",
+                     "name":  "cs-lum-35",
+                     "file":  "cs-lum-35.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-36.webp",
+                     "name":  "cs-lum-36",
+                     "file":  "cs-lum-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-37.webp",
+                     "name":  "cs-lum-37",
+                     "file":  "cs-lum-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-38.webp",
+                     "name":  "cs-lum-38",
+                     "file":  "cs-lum-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-39.webp",
+                     "name":  "cs-lum-39",
+                     "file":  "cs-lum-39.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-40.webp",
+                     "name":  "cs-lum-40",
+                     "file":  "cs-lum-40.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-41.webp",
+                     "name":  "cs-lum-41",
+                     "file":  "cs-lum-41.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-42.webp",
+                     "name":  "cs-lum-42",
+                     "file":  "cs-lum-42.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-44.webp",
+                     "name":  "cs-lum-44",
+                     "file":  "cs-lum-44.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-45.webp",
+                     "name":  "cs-lum-45",
+                     "file":  "cs-lum-45.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-46.webp",
+                     "name":  "cs-lum-46",
+                     "file":  "cs-lum-46.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-47.webp",
+                     "name":  "cs-lum-47",
+                     "file":  "cs-lum-47.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-48.webp",
+                     "name":  "cs-lum-48",
+                     "file":  "cs-lum-48.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-49.webp",
+                     "name":  "cs-lum-49",
+                     "file":  "cs-lum-49.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-lum-50.webp",
+                     "name":  "cs-lum-50",
+                     "file":  "cs-lum-50.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-midnight.webp",
+                     "name":  "cs-midnight",
+                     "file":  "cs-midnight.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-01.webp",
+                     "name":  "cs-mx-01",
+                     "file":  "cs-mx-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-02.webp",
+                     "name":  "cs-mx-02",
+                     "file":  "cs-mx-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-03.webp",
+                     "name":  "cs-mx-03",
+                     "file":  "cs-mx-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-05.webp",
+                     "name":  "cs-mx-05",
+                     "file":  "cs-mx-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-06.webp",
+                     "name":  "cs-mx-06",
+                     "file":  "cs-mx-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-07.webp",
+                     "name":  "cs-mx-07",
+                     "file":  "cs-mx-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-08.webp",
+                     "name":  "cs-mx-08",
+                     "file":  "cs-mx-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-09.webp",
+                     "name":  "cs-mx-09",
+                     "file":  "cs-mx-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-10.webp",
+                     "name":  "cs-mx-10",
+                     "file":  "cs-mx-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-11.webp",
+                     "name":  "cs-mx-11",
+                     "file":  "cs-mx-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-12.webp",
+                     "name":  "cs-mx-12",
+                     "file":  "cs-mx-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-13.webp",
+                     "name":  "cs-mx-13",
+                     "file":  "cs-mx-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-14.webp",
+                     "name":  "cs-mx-14",
+                     "file":  "cs-mx-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-15.webp",
+                     "name":  "cs-mx-15",
+                     "file":  "cs-mx-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-16.webp",
+                     "name":  "cs-mx-16",
+                     "file":  "cs-mx-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-17.webp",
+                     "name":  "cs-mx-17",
+                     "file":  "cs-mx-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-18.webp",
+                     "name":  "cs-mx-18",
+                     "file":  "cs-mx-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-19.webp",
+                     "name":  "cs-mx-19",
+                     "file":  "cs-mx-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-mx-20.webp",
+                     "name":  "cs-mx-20",
+                     "file":  "cs-mx-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-p-stomp.webp",
+                     "name":  "cs-p-stomp",
+                     "file":  "cs-p-stomp.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-02.webp",
+                     "name":  "cs-pick-02",
+                     "file":  "cs-pick-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-03.webp",
+                     "name":  "cs-pick-03",
+                     "file":  "cs-pick-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-04.webp",
+                     "name":  "cs-pick-04",
+                     "file":  "cs-pick-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-05.webp",
+                     "name":  "cs-pick-05",
+                     "file":  "cs-pick-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-06.webp",
+                     "name":  "cs-pick-06",
+                     "file":  "cs-pick-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-07.webp",
+                     "name":  "cs-pick-07",
+                     "file":  "cs-pick-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-08.webp",
+                     "name":  "cs-pick-08",
+                     "file":  "cs-pick-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-09.webp",
+                     "name":  "cs-pick-09",
+                     "file":  "cs-pick-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-10.webp",
+                     "name":  "cs-pick-10",
+                     "file":  "cs-pick-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-11.webp",
+                     "name":  "cs-pick-11",
+                     "file":  "cs-pick-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-12.webp",
+                     "name":  "cs-pick-12",
+                     "file":  "cs-pick-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-13.webp",
+                     "name":  "cs-pick-13",
+                     "file":  "cs-pick-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-14.webp",
+                     "name":  "cs-pick-14",
+                     "file":  "cs-pick-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-15.webp",
+                     "name":  "cs-pick-15",
+                     "file":  "cs-pick-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-16.webp",
+                     "name":  "cs-pick-16",
+                     "file":  "cs-pick-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-17.webp",
+                     "name":  "cs-pick-17",
+                     "file":  "cs-pick-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-18.webp",
+                     "name":  "cs-pick-18",
+                     "file":  "cs-pick-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pick-19.webp",
+                     "name":  "cs-pick-19",
+                     "file":  "cs-pick-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-01.webp",
+                     "name":  "cs-pop-01",
+                     "file":  "cs-pop-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-02.webp",
+                     "name":  "cs-pop-02",
+                     "file":  "cs-pop-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-03.webp",
+                     "name":  "cs-pop-03",
+                     "file":  "cs-pop-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-04.webp",
+                     "name":  "cs-pop-04",
+                     "file":  "cs-pop-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-05.webp",
+                     "name":  "cs-pop-05",
+                     "file":  "cs-pop-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-07.webp",
+                     "name":  "cs-pop-07",
+                     "file":  "cs-pop-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-08.webp",
+                     "name":  "cs-pop-08",
+                     "file":  "cs-pop-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-09.webp",
+                     "name":  "cs-pop-09",
+                     "file":  "cs-pop-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-11.webp",
+                     "name":  "cs-pop-11",
+                     "file":  "cs-pop-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-pop-15.webp",
+                     "name":  "cs-pop-15",
+                     "file":  "cs-pop-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-raat-box.webp",
+                     "name":  "cs-raat-box",
+                     "file":  "cs-raat-box.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-saaf.webp",
+                     "name":  "cs-saaf",
+                     "file":  "cs-saaf.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-sig-06.webp",
+                     "name":  "cs-sig-06",
+                     "file":  "cs-sig-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-sig-11.webp",
+                     "name":  "cs-sig-11",
+                     "file":  "cs-sig-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-sig-15.webp",
+                     "name":  "cs-sig-15",
+                     "file":  "cs-sig-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-sig-25.webp",
+                     "name":  "cs-sig-25",
+                     "file":  "cs-sig-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-tk-01.webp",
+                     "name":  "cs-tk-01",
+                     "file":  "cs-tk-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-tk-02.webp",
+                     "name":  "cs-tk-02",
+                     "file":  "cs-tk-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-tk-03.webp",
+                     "name":  "cs-tk-03",
+                     "file":  "cs-tk-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-tk-04.webp",
+                     "name":  "cs-tk-04",
+                     "file":  "cs-tk-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-tk-05.webp",
+                     "name":  "cs-tk-05",
+                     "file":  "cs-tk-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-tk-06.webp",
+                     "name":  "cs-tk-06",
+                     "file":  "cs-tk-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-tk-07.webp",
+                     "name":  "cs-tk-07",
+                     "file":  "cs-tk-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-01.webp",
+                     "name":  "cs-trend-01",
+                     "file":  "cs-trend-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-02.webp",
+                     "name":  "cs-trend-02",
+                     "file":  "cs-trend-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-03.webp",
+                     "name":  "cs-trend-03",
+                     "file":  "cs-trend-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-04.webp",
+                     "name":  "cs-trend-04",
+                     "file":  "cs-trend-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-05.webp",
+                     "name":  "cs-trend-05",
+                     "file":  "cs-trend-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-06.webp",
+                     "name":  "cs-trend-06",
+                     "file":  "cs-trend-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-07.webp",
+                     "name":  "cs-trend-07",
+                     "file":  "cs-trend-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-08.webp",
+                     "name":  "cs-trend-08",
+                     "file":  "cs-trend-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-10.webp",
+                     "name":  "cs-trend-10",
+                     "file":  "cs-trend-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-11.webp",
+                     "name":  "cs-trend-11",
+                     "file":  "cs-trend-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-12.webp",
+                     "name":  "cs-trend-12",
+                     "file":  "cs-trend-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-13.webp",
+                     "name":  "cs-trend-13",
+                     "file":  "cs-trend-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-14.webp",
+                     "name":  "cs-trend-14",
+                     "file":  "cs-trend-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-trend-16.webp",
+                     "name":  "cs-trend-16",
+                     "file":  "cs-trend-16.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-02.webp",
+                     "name":  "cs-type-02",
+                     "file":  "cs-type-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-03.webp",
+                     "name":  "cs-type-03",
+                     "file":  "cs-type-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-04.webp",
+                     "name":  "cs-type-04",
+                     "file":  "cs-type-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-05.webp",
+                     "name":  "cs-type-05",
+                     "file":  "cs-type-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-06.webp",
+                     "name":  "cs-type-06",
+                     "file":  "cs-type-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-07.webp",
+                     "name":  "cs-type-07",
+                     "file":  "cs-type-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-08.webp",
+                     "name":  "cs-type-08",
+                     "file":  "cs-type-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-09.webp",
+                     "name":  "cs-type-09",
+                     "file":  "cs-type-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-10.webp",
+                     "name":  "cs-type-10",
+                     "file":  "cs-type-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-11.webp",
+                     "name":  "cs-type-11",
+                     "file":  "cs-type-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-12.webp",
+                     "name":  "cs-type-12",
+                     "file":  "cs-type-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-type-13.webp",
+                     "name":  "cs-type-13",
+                     "file":  "cs-type-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-uchaal.webp",
+                     "name":  "cs-uchaal",
+                     "file":  "cs-uchaal.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-02.webp",
+                     "name":  "cs-ult-02",
+                     "file":  "cs-ult-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-05.webp",
+                     "name":  "cs-ult-05",
+                     "file":  "cs-ult-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-08.webp",
+                     "name":  "cs-ult-08",
+                     "file":  "cs-ult-08.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-09.webp",
+                     "name":  "cs-ult-09",
+                     "file":  "cs-ult-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-10.webp",
+                     "name":  "cs-ult-10",
+                     "file":  "cs-ult-10.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-11.webp",
+                     "name":  "cs-ult-11",
+                     "file":  "cs-ult-11.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-12.webp",
+                     "name":  "cs-ult-12",
+                     "file":  "cs-ult-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-13.webp",
+                     "name":  "cs-ult-13",
+                     "file":  "cs-ult-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-14.webp",
+                     "name":  "cs-ult-14",
+                     "file":  "cs-ult-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-15.webp",
+                     "name":  "cs-ult-15",
+                     "file":  "cs-ult-15.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-17.webp",
+                     "name":  "cs-ult-17",
+                     "file":  "cs-ult-17.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-18.webp",
+                     "name":  "cs-ult-18",
+                     "file":  "cs-ult-18.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-20.webp",
+                     "name":  "cs-ult-20",
+                     "file":  "cs-ult-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-21.webp",
+                     "name":  "cs-ult-21",
+                     "file":  "cs-ult-21.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-22.webp",
+                     "name":  "cs-ult-22",
+                     "file":  "cs-ult-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-26.webp",
+                     "name":  "cs-ult-26",
+                     "file":  "cs-ult-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-27.webp",
+                     "name":  "cs-ult-27",
+                     "file":  "cs-ult-27.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-28.webp",
+                     "name":  "cs-ult-28",
+                     "file":  "cs-ult-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-29.webp",
+                     "name":  "cs-ult-29",
+                     "file":  "cs-ult-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-30.webp",
+                     "name":  "cs-ult-30",
+                     "file":  "cs-ult-30.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-31.webp",
+                     "name":  "cs-ult-31",
+                     "file":  "cs-ult-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-32.webp",
+                     "name":  "cs-ult-32",
+                     "file":  "cs-ult-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-33.webp",
+                     "name":  "cs-ult-33",
+                     "file":  "cs-ult-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-36.webp",
+                     "name":  "cs-ult-36",
+                     "file":  "cs-ult-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-37.webp",
+                     "name":  "cs-ult-37",
+                     "file":  "cs-ult-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-38.webp",
+                     "name":  "cs-ult-38",
+                     "file":  "cs-ult-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-46.webp",
+                     "name":  "cs-ult-46",
+                     "file":  "cs-ult-46.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-47.webp",
+                     "name":  "cs-ult-47",
+                     "file":  "cs-ult-47.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-ult-49.webp",
+                     "name":  "cs-ult-49",
+                     "file":  "cs-ult-49.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v-orbit.webp",
+                     "name":  "cs-v-orbit",
+                     "file":  "cs-v-orbit.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v-shadow.webp",
+                     "name":  "cs-v-shadow",
+                     "file":  "cs-v-shadow.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-01.webp",
+                     "name":  "cs-v50-01",
+                     "file":  "cs-v50-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-02.webp",
+                     "name":  "cs-v50-02",
+                     "file":  "cs-v50-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-03.webp",
+                     "name":  "cs-v50-03",
+                     "file":  "cs-v50-03.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-04.webp",
+                     "name":  "cs-v50-04",
+                     "file":  "cs-v50-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-05.webp",
+                     "name":  "cs-v50-05",
+                     "file":  "cs-v50-05.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-06.webp",
+                     "name":  "cs-v50-06",
+                     "file":  "cs-v50-06.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-07.webp",
+                     "name":  "cs-v50-07",
+                     "file":  "cs-v50-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-09.webp",
+                     "name":  "cs-v50-09",
+                     "file":  "cs-v50-09.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-12.webp",
+                     "name":  "cs-v50-12",
+                     "file":  "cs-v50-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-13.webp",
+                     "name":  "cs-v50-13",
+                     "file":  "cs-v50-13.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-14.webp",
+                     "name":  "cs-v50-14",
+                     "file":  "cs-v50-14.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-19.webp",
+                     "name":  "cs-v50-19",
+                     "file":  "cs-v50-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-20.webp",
+                     "name":  "cs-v50-20",
+                     "file":  "cs-v50-20.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-24.webp",
+                     "name":  "cs-v50-24",
+                     "file":  "cs-v50-24.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-25.webp",
+                     "name":  "cs-v50-25",
+                     "file":  "cs-v50-25.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-26.webp",
+                     "name":  "cs-v50-26",
+                     "file":  "cs-v50-26.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-28.webp",
+                     "name":  "cs-v50-28",
+                     "file":  "cs-v50-28.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-29.webp",
+                     "name":  "cs-v50-29",
+                     "file":  "cs-v50-29.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-31.webp",
+                     "name":  "cs-v50-31",
+                     "file":  "cs-v50-31.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-32.webp",
+                     "name":  "cs-v50-32",
+                     "file":  "cs-v50-32.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-33.webp",
+                     "name":  "cs-v50-33",
+                     "file":  "cs-v50-33.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-35.webp",
+                     "name":  "cs-v50-35",
+                     "file":  "cs-v50-35.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-36.webp",
+                     "name":  "cs-v50-36",
+                     "file":  "cs-v50-36.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-37.webp",
+                     "name":  "cs-v50-37",
+                     "file":  "cs-v50-37.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-38.webp",
+                     "name":  "cs-v50-38",
+                     "file":  "cs-v50-38.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-39.webp",
+                     "name":  "cs-v50-39",
+                     "file":  "cs-v50-39.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-41.webp",
+                     "name":  "cs-v50-41",
+                     "file":  "cs-v50-41.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-v50-50.webp",
+                     "name":  "cs-v50-50",
+                     "file":  "cs-v50-50.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/cs-wing-02.webp",
+                     "name":  "cs-wing-02",
+                     "file":  "cs-wing-02.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/emo-01-still.webp",
+                     "name":  "emo-01-still",
+                     "file":  "emo-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/emo-01.webp",
+                     "name":  "emo-01",
+                     "file":  "emo-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lit-12-still.webp",
+                     "name":  "lit-12-still",
+                     "file":  "lit-12-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lit-12.webp",
+                     "name":  "lit-12",
+                     "file":  "lit-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lum-01-still.webp",
+                     "name":  "lum-01-still",
+                     "file":  "lum-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lum-01.webp",
+                     "name":  "lum-01",
+                     "file":  "lum-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lum-07-still.webp",
+                     "name":  "lum-07-still",
+                     "file":  "lum-07-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lum-07.webp",
+                     "name":  "lum-07",
+                     "file":  "lum-07.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lum-12-still.webp",
+                     "name":  "lum-12-still",
+                     "file":  "lum-12-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lum-12.webp",
+                     "name":  "lum-12",
+                     "file":  "lum-12.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lum-19-still.webp",
+                     "name":  "lum-19-still",
+                     "file":  "lum-19-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/lum-19.webp",
+                     "name":  "lum-19",
+                     "file":  "lum-19.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/mx-04-still.webp",
+                     "name":  "mx-04-still",
+                     "file":  "mx-04-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/mx-04.webp",
+                     "name":  "mx-04",
+                     "file":  "mx-04.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/pick-01-still.webp",
+                     "name":  "pick-01-still",
+                     "file":  "pick-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/pick-01.webp",
+                     "name":  "pick-01",
+                     "file":  "pick-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/type-01-still.webp",
+                     "name":  "type-01-still",
+                     "file":  "type-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/type-01.webp",
+                     "name":  "type-01",
+                     "file":  "type-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/ult-01-still.webp",
+                     "name":  "ult-01-still",
+                     "file":  "ult-01-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/ult-01.webp",
+                     "name":  "ult-01",
+                     "file":  "ult-01.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/ult-23-still.webp",
+                     "name":  "ult-23-still",
+                     "file":  "ult-23-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/ult-23.webp",
+                     "name":  "ult-23",
+                     "file":  "ult-23.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/v50-22-still.webp",
+                     "name":  "v50-22-still",
+                     "file":  "v50-22-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/v50-22.webp",
+                     "name":  "v50-22",
+                     "file":  "v50-22.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/v50-40-still.webp",
+                     "name":  "v50-40-still",
+                     "file":  "v50-40-still.webp"
+                 },
+                 {
+                     "path":  "WEBP/show/flat/v50-40.webp",
+                     "name":  "v50-40",
+                     "file":  "v50-40.webp"
+                 }
+             ]
+}

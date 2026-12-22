@@ -65,8 +65,7 @@ import com.example.model.TextFontPreset
 import com.example.model.TextOverlayConfig
 import com.example.ui.components.PresetSelectionPurple
 import com.example.ui.components.SelectedPresetEditOverlay
-import com.example.ui.components.PresetSelectionPurple
-import com.example.ui.components.SelectedPresetEditOverlay
+import com.example.ui.editor.RemoteCaptionPreviewGrid
 
 private val TemplateFilterCategories = listOf(
     "Trending",
@@ -114,11 +113,13 @@ fun TextTemplatesTab(
     onResetDefault: () -> Unit,
     onJumpToStyleEditor: () -> Unit,
     onOpenTimingPanel: (() -> Unit)? = null,
+    onUpdateTextConfig: (((TextOverlayConfig) -> TextOverlayConfig) -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
     var searchOpen by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
     var showSavedOnly by remember { mutableStateOf(false) }
+    var showCloudLibrary by remember { mutableStateOf(true) }
     var selectedCategory by remember { mutableStateOf("Trending") }
     var scrimTemplateId by remember { mutableStateOf(activeTemplateId) }
 
@@ -232,6 +233,88 @@ fun TextTemplatesTab(
             )
         }
 
+        // Source Toggle: Cloud Library (jsDelivr WebP) | Built-in
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Surface(
+                onClick = { showCloudLibrary = true },
+                shape = RoundedCornerShape(10.dp),
+                color = if (showCloudLibrary) palette.accentSoft else palette.surfaceBg,
+                border = BorderStroke(1.dp, if (showCloudLibrary) palette.accent else palette.border),
+                modifier = Modifier
+                    .weight(1f)
+                    .height(48.dp)
+                    .testTag("text_drawer_source_cloud_btn")
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Text(
+                        text = "Cloud Library",
+                        fontSize = 12.sp,
+                        fontWeight = if (showCloudLibrary) FontWeight.Bold else FontWeight.Medium,
+                        color = if (showCloudLibrary) palette.accent else palette.textPrimary,
+                        maxLines = 1
+                    )
+                }
+            }
+            Surface(
+                onClick = { showCloudLibrary = false },
+                shape = RoundedCornerShape(10.dp),
+                color = if (!showCloudLibrary) palette.accentSoft else palette.surfaceBg,
+                border = BorderStroke(1.dp, if (!showCloudLibrary) palette.accent else palette.border),
+                modifier = Modifier
+                    .weight(1f)
+                    .height(48.dp)
+                    .testTag("text_drawer_source_builtin_btn")
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Text(
+                        text = "Built-in (${templates.size})",
+                        fontSize = 12.sp,
+                        fontWeight = if (!showCloudLibrary) FontWeight.Bold else FontWeight.Medium,
+                        color = if (!showCloudLibrary) palette.accent else palette.textPrimary,
+                        maxLines = 1
+                    )
+                }
+            }
+        }
+
+        if (showCloudLibrary) {
+            RemoteCaptionPreviewGrid(
+                existingTemplates = templates,
+                activeTemplateId = activeTemplateId,
+                onApplyPreset = { preset ->
+                    scrimTemplateId = preset.id
+                    onApplyTemplate(preset)
+                },
+                onFontLoadedForSelection = { localPath, displayName, cardId ->
+                    if (activeTemplateId == cardId || scrimTemplateId == cardId) {
+                        onUpdateTextConfig?.invoke { prev ->
+                            prev.copy(
+                                customFontPath = localPath,
+                                customFontName = displayName
+                            )
+                        }
+                    }
+                },
+                onOpenEditPanel = {
+                    if (onOpenTimingPanel != null) onOpenTimingPanel()
+                    else onJumpToStyleEditor()
+                },
+                searchQuery = searchQuery,
+                showSavedOnly = showSavedOnly,
+                bookmarkedIds = bookmarkedIds,
+                onToggleBookmark = onToggleBookmark,
+                onResetDefault = {
+                    scrimTemplateId = null
+                    onResetDefault()
+                },
+                isDarkSurface = palette.isDark,
+                fillAvailableHeight = true,
+                modifier = Modifier.weight(1f)
+            )
+        } else {
         // Template Card Grid starting with "Default" reset card
         LazyVerticalGrid(
             columns = GridCells.Fixed(3),
@@ -368,6 +451,7 @@ fun TextTemplatesTab(
                     }
                 }
             }
+        }
         }
     }
 }

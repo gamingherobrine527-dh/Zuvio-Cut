@@ -50,7 +50,9 @@ data class CaptionTemplatePreset(
     val previewUrl: String? = null,
     val sampleText: String? = null,
     val sourceExtensionName: String? = null,
-    val v1Spec: CaptionV1Spec? = null
+    val v1Spec: CaptionV1Spec? = null,
+    val customFontPath: String? = null,
+    val customFontName: String? = null
 ) {
     fun resolvedTextureStyle(): TextTextureStyle {
         textureStyle?.let { raw ->
@@ -189,7 +191,9 @@ data class CaptionTemplatePreset(
             textAnimStyle = animStyle,
             textAnimSpeed = (textAnimSpeed ?: 1.0f).coerceIn(0.5f, 2.5f),
             activeWordStyle = wordStyle,
-            v1Spec = v1Spec
+            v1Spec = v1Spec,
+            customFontPath = customFontPath,
+            customFontName = customFontName
         )
     }
 }

@@ -62,6 +62,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
@@ -132,6 +133,7 @@ fun CaptionsStudioDrawer(
     var subTab by remember { mutableStateOf(CaptionsSubTab.TEMPLATES) }
     var selectedLanguageTab by remember { mutableStateOf("All") }
     var selectedCategory by remember { mutableStateOf("All") }
+    var showCloudLibrary by remember { mutableStateOf(true) }
     var activePresetForNew by remember(templates) { mutableStateOf(templates.firstOrNull()) }
     var showCaptionTimingDialog by remember { mutableStateOf(false) }
 
@@ -215,6 +217,95 @@ fun CaptionsStudioDrawer(
 
         when (subTab) {
             CaptionsSubTab.TEMPLATES -> {
+                val isDarkUi = MaterialTheme.colorScheme.surface.luminance() < 0.5f
+
+                // Source Switcher: Cloud Library (613 WebP cards via jsDelivr) | Built-in
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    val cloudLabel = "Cloud Library"
+                    val localLabel = "Built-in (${templates.size})"
+                    Surface(
+                        onClick = { showCloudLibrary = true },
+                        shape = RoundedCornerShape(10.dp),
+                        color = if (showCloudLibrary) PresetSelectionPurple.copy(alpha = 0.16f)
+                        else MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f),
+                        border = BorderStroke(
+                            1.dp,
+                            if (showCloudLibrary) PresetSelectionPurple
+                            else MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f)
+                        ),
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(48.dp)
+                            .testTag("captions_source_cloud_btn")
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Text(
+                                text = cloudLabel,
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = if (showCloudLibrary) FontWeight.Bold else FontWeight.Medium,
+                                color = if (showCloudLibrary) PresetSelectionPurple
+                                else MaterialTheme.colorScheme.onSurfaceVariant,
+                                maxLines = 1
+                            )
+                        }
+                    }
+                    Surface(
+                        onClick = { showCloudLibrary = false },
+                        shape = RoundedCornerShape(10.dp),
+                        color = if (!showCloudLibrary) PresetSelectionPurple.copy(alpha = 0.16f)
+                        else MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f),
+                        border = BorderStroke(
+                            1.dp,
+                            if (!showCloudLibrary) PresetSelectionPurple
+                            else MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f)
+                        ),
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(48.dp)
+                            .testTag("captions_source_builtin_btn")
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Text(
+                                text = localLabel,
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = if (!showCloudLibrary) FontWeight.Bold else FontWeight.Medium,
+                                color = if (!showCloudLibrary) PresetSelectionPurple
+                                else MaterialTheme.colorScheme.onSurfaceVariant,
+                                maxLines = 1
+                            )
+                        }
+                    }
+                }
+
+                if (showCloudLibrary) {
+                    RemoteCaptionPreviewGrid(
+                        existingTemplates = templates,
+                        activeTemplateId = selectedClip?.textConfig?.templateId,
+                        onApplyPreset = { preset ->
+                            activePresetForNew = preset
+                            onApplyTemplate(preset)
+                            onItemSelected()
+                        },
+                        onFontLoadedForSelection = { localPath, displayName, cardId ->
+                            if (selectedClip?.textConfig?.templateId == cardId || activePresetForNew?.id == cardId) {
+                                onUpdateText { cfg ->
+                                    cfg.copy(
+                                        customFontPath = localPath,
+                                        customFontName = displayName
+                                    )
+                                }
+                            }
+                        },
+                        onOpenEditPanel = { showCaptionTimingDialog = true },
+                        isDarkSurface = isDarkUi,
+                        fillAvailableHeight = fillSheetHeight,
+                        modifier = if (fillSheetHeight) Modifier.weight(1f) else Modifier.fillMaxWidth()
+                    )
+                } else {
                 // Live continuous animation clock for authentic animated & textured mini-stage previews
                 var previewClockMs by remember { mutableLongStateOf(0L) }
                 LaunchedEffect(Unit) {
@@ -439,6 +530,7 @@ fun CaptionsStudioDrawer(
                             renderTemplateCard(preset, Modifier.width(132.dp))
                         }
                     }
+                }
                 }
             }
 
