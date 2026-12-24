@@ -1,11 +1,17 @@
 package com.example.ui.editor
 
+import android.Manifest
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.graphics.Canvas as AndroidCanvas
 import android.net.Uri
+import android.os.Build
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
@@ -200,21 +206,41 @@ fun ExportVideoModal(
         ExportSettingsConfig.formatFileSize(currentConfig.estimatedFileSizeBytes(effectiveDurationMs))
     }
 
-    fun handleCloseOrCancel() {
-        if (exportState is ExportUiState.Exporting) {
-            onCancelExport()
-        } else {
-            onDismiss()
-        }
-    }
-
-    fun launchExport() {
+    fun startExportNow() {
         val segmentsToExport = if (hasBreakSegments && batchExportEnabled) {
             selectedSegments.ifEmpty { return }
         } else {
             null
         }
         onStartExport(currentConfig, segmentsToExport)
+    }
+
+    val notificationPermissionLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.RequestPermission()
+    ) { _ ->
+        // Always start export regardless of notification permission decision
+        startExportNow()
+    }
+
+    fun handleCloseOrCancel() {
+        // Minimize/dismiss back to timeline; active export keeps running in background.
+        // Only the explicit 'Cancel Export' button cancels the background export service.
+        onDismiss()
+    }
+
+    fun launchExport() {
+        if (hasBreakSegments && batchExportEnabled && selectedSegments.isEmpty()) return
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            val granted = ContextCompat.checkSelfPermission(
+                context,
+                Manifest.permission.POST_NOTIFICATIONS
+            ) == PackageManager.PERMISSION_GRANTED
+            if (!granted) {
+                notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                return
+            }
+        }
+        startExportNow()
     }
 
     BackHandler {
@@ -258,7 +284,7 @@ fun ExportVideoModal(
                     ) {
                         Icon(
                             imageVector = Icons.Rounded.Close,
-                            contentDescription = if (exportState is ExportUiState.Exporting) "Cancel export" else "Close export settings",
+                            contentDescription = if (exportState is ExportUiState.Exporting) "Minimize export" else "Close export settings",
                             tint = ZuvioSilver,
                             modifier = Modifier.size(20.dp)
                         )
@@ -850,7 +876,7 @@ fun ExportVideoModal(
                                     fontWeight = FontWeight.SemiBold
                                 )
                                 Text(
-                                    text = "Hardware-accelerated constant-frame-rate encoding • ${currentConfig.summarySubtitle}",
+                                    text = "Continues in background • ${currentConfig.summarySubtitle}",
                                     style = MaterialTheme.typography.labelSmall,
                                     color = ZuvioSilverMuted
                                 )
@@ -914,11 +940,12 @@ fun ExportVideoModal(
                                             fontWeight = FontWeight.Bold
                                         )
                                         val isAudio = results.firstOrNull()?.isAudioOnly == true
+                                        val isStreamCopy = results.any { it.isStreamCopy }
                                         Text(
-                                            text = if (isAudio) {
-                                                "Saved to Music / Zuvio Cut • Ready to share."
-                                            } else {
-                                                "Saved watermark-free MP4 to Movies / Zuvio Cut."
+                                            text = when {
+                                                isAudio -> "Saved to Music / Zuvio Cut • Ready to share."
+                                                isStreamCopy && results.all { it.isStreamCopy } -> "Instant stream copy • Saved to Movies / Zuvio Cut."
+                                                else -> "Saved watermark-free MP4 to Movies / Zuvio Cut."
                                             },
                                             style = MaterialTheme.typography.bodySmall,
                                             color = ZuvioSilverMuted

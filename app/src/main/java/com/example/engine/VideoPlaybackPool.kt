@@ -587,6 +587,15 @@ class VideoPlaybackPool(
         private var lastDecodedPtsMs: Long = -1L
         private var lastBitmap: Bitmap? = null
         private val bufferInfo = MediaCodec.BufferInfo()
+        private var reusableYBytes = ByteArray(0)
+        private var reusableUBytes = ByteArray(0)
+        private var reusableVBytes = ByteArray(0)
+        private var reusablePixels = IntArray(0)
+        private var reusableBaseBitmap: Bitmap? = null
+        private var reusableRotatedBitmap: Bitmap? = null
+        private var reusableRotateCanvas: android.graphics.Canvas? = null
+        private val reusableRotateMatrix = Matrix()
+        private val reusablePaint = android.graphics.Paint(android.graphics.Paint.FILTER_BITMAP_FLAG)
 
         @Synchronized
         fun getFrameAt(targetMs: Long): Bitmap? {
@@ -650,7 +659,7 @@ class VideoPlaybackPool(
                         val img = runCatching { activeCodec.getOutputImage(outIdx) }.getOrNull()
                         if (img != null) {
                             sawAnyImage = true
-                            val bmp = yuvImageToScaledBitmap(img, rotationDeg, maxSide)
+                            val bmp = convertYuvToReusableBitmap(img, rotationDeg, maxSide)
                             runCatching { img.close() }
                             activeCodec.releaseOutputBuffer(outIdx, false)
                             if (bmp != null) {
@@ -679,6 +688,156 @@ class VideoPlaybackPool(
                 }
             }
             return lastBitmap
+        }
+
+        private fun convertYuvToReusableBitmap(image: Image, rotationDeg: Int, maxSide: Int): Bitmap? {
+            return try {
+                val crop = image.cropRect
+                val srcW = crop.width().coerceAtLeast(2)
+                val srcH = crop.height().coerceAtLeast(2)
+                val planes = image.planes
+                if (planes.size < 3) return null
+
+                val step = max(1, (max(srcW, srcH) / maxSide.toFloat()).toInt().coerceAtLeast(1))
+                val outW = (srcW / step).coerceAtLeast(2)
+                val outH = (srcH / step).coerceAtLeast(2)
+
+                val yPlane = planes[0]
+                val uPlane = planes[1]
+                val vPlane = planes[2]
+                val yBuf = yPlane.buffer
+                val uBuf = uPlane.buffer
+                val vBuf = vPlane.buffer
+
+                // Bulk copy each plane into a reusable ByteArray to avoid millions of JNI buffer.get(idx) calls
+                val yLen = yBuf.remaining()
+                val uLen = uBuf.remaining()
+                val vLen = vBuf.remaining()
+                if (reusableYBytes.size < yLen) reusableYBytes = ByteArray(yLen)
+                if (reusableUBytes.size < uLen) reusableUBytes = ByteArray(uLen)
+                if (reusableVBytes.size < vLen) reusableVBytes = ByteArray(vLen)
+                yBuf.get(reusableYBytes, 0, yLen)
+                uBuf.get(reusableUBytes, 0, uLen)
+                vBuf.get(reusableVBytes, 0, vLen)
+
+                val yArr = reusableYBytes
+                val uArr = reusableUBytes
+                val vArr = reusableVBytes
+                val yRowStride = yPlane.rowStride
+                val yPixStride = yPlane.pixelStride
+                val uRowStride = uPlane.rowStride
+                val uPixStride = uPlane.pixelStride
+                val vRowStride = vPlane.rowStride
+                val vPixStride = vPlane.pixelStride
+
+                val pixelCount = outW * outH
+                if (reusablePixels.size < pixelCount) {
+                    reusablePixels = IntArray(pixelCount)
+                }
+                val pixels = reusablePixels
+
+                val cropLeft = crop.left
+                val cropTop = crop.top
+                val yMaxIdx = yLen - 1
+                val uMaxIdx = uLen - 1
+                val vMaxIdx = vLen - 1
+
+                var outIdx = 0
+                for (oy in 0 until outH) {
+                    val sy = cropTop + oy * step
+                    val yRowOffset = sy * yRowStride
+                    val uvY = sy shr 1
+                    val uRowOffset = uvY * uRowStride
+                    val vRowOffset = uvY * vRowStride
+
+                    if (step == 1 && yPixStride == 1 && uPixStride == 2 && vPixStride == 2) {
+                        // Fast path for standard NV12/NV21 semi-planar hardware decoder output
+                        var yIndex = yRowOffset + cropLeft
+                        var uvIndexBase = cropLeft shr 1
+                        var sx = cropLeft
+                        var uIndex = uRowOffset + (uvIndexBase shl 1)
+                        var vIndex = vRowOffset + (uvIndexBase shl 1)
+                        for (ox in 0 until outW) {
+                            val yRaw = if (yIndex <= yMaxIdx) yArr[yIndex].toInt() and 0xFF else 16
+                            val uRaw = if (uIndex <= uMaxIdx) uArr[uIndex].toInt() and 0xFF else 128
+                            val vRaw = if (vIndex <= vMaxIdx) vArr[vIndex].toInt() and 0xFF else 128
+                            val y = yRaw - 16
+                            val u = uRaw - 128
+                            val v = vRaw - 128
+                            val yVal = if (y < 0) 0 else y * 1192
+                            var r = (yVal + 1634 * v) shr 10
+                            var g = (yVal - 833 * v - 400 * u) shr 10
+                            var b = (yVal + 2066 * u) shr 10
+                            if (r < 0) r = 0 else if (r > 255) r = 255
+                            if (g < 0) g = 0 else if (g > 255) g = 255
+                            if (b < 0) b = 0 else if (b > 255) b = 255
+                            pixels[outIdx++] = -0x1000000 or (r shl 16) or (g shl 8) or b
+                            yIndex++
+                            if ((sx and 1) == 1) {
+                                uIndex += 2
+                                vIndex += 2
+                            }
+                            sx++
+                        }
+                    } else {
+                        for (ox in 0 until outW) {
+                            val sx = cropLeft + ox * step
+                            val yIndex = (yRowOffset + sx * yPixStride).coerceIn(0, yMaxIdx)
+                            val uvX = sx shr 1
+                            val uIndex = (uRowOffset + uvX * uPixStride).coerceIn(0, uMaxIdx)
+                            val vIndex = (vRowOffset + uvX * vPixStride).coerceIn(0, vMaxIdx)
+
+                            val y = (yArr[yIndex].toInt() and 0xFF) - 16
+                            val u = (uArr[uIndex].toInt() and 0xFF) - 128
+                            val v = (vArr[vIndex].toInt() and 0xFF) - 128
+
+                            val yVal = if (y < 0) 0 else y * 1192
+                            var r = (yVal + 1634 * v) shr 10
+                            var g = (yVal - 833 * v - 400 * u) shr 10
+                            var b = (yVal + 2066 * u) shr 10
+
+                            if (r < 0) r = 0 else if (r > 255) r = 255
+                            if (g < 0) g = 0 else if (g > 255) g = 255
+                            if (b < 0) b = 0 else if (b > 255) b = 255
+
+                            pixels[outIdx++] = -0x1000000 or (r shl 16) or (g shl 8) or b
+                        }
+                    }
+                }
+
+                var baseBmp = reusableBaseBitmap
+                if (baseBmp == null || baseBmp.isRecycled || baseBmp.width != outW || baseBmp.height != outH) {
+                    baseBmp?.recycle()
+                    baseBmp = Bitmap.createBitmap(outW, outH, Bitmap.Config.ARGB_8888)
+                    reusableBaseBitmap = baseBmp
+                }
+                baseBmp.setPixels(pixels, 0, outW, 0, 0, outW, outH)
+
+                val normRot = ((rotationDeg % 360) + 360) % 360
+                if (normRot != 0) {
+                    val swap = normRot == 90 || normRot == 270
+                    val rotW = if (swap) outH else outW
+                    val rotH = if (swap) outW else outH
+                    var rotBmp = reusableRotatedBitmap
+                    if (rotBmp == null || rotBmp.isRecycled || rotBmp.width != rotW || rotBmp.height != rotH) {
+                        rotBmp?.recycle()
+                        rotBmp = Bitmap.createBitmap(rotW, rotH, Bitmap.Config.ARGB_8888)
+                        reusableRotatedBitmap = rotBmp
+                        reusableRotateCanvas = android.graphics.Canvas(rotBmp)
+                    }
+                    val rotCanvas = reusableRotateCanvas ?: android.graphics.Canvas(rotBmp).also { reusableRotateCanvas = it }
+                    reusableRotateMatrix.reset()
+                    reusableRotateMatrix.postTranslate(-outW * 0.5f, -outH * 0.5f)
+                    reusableRotateMatrix.postRotate(normRot.toFloat())
+                    reusableRotateMatrix.postTranslate(rotW * 0.5f, rotH * 0.5f)
+                    rotCanvas.drawBitmap(baseBmp, reusableRotateMatrix, reusablePaint)
+                    rotBmp
+                } else {
+                    baseBmp
+                }
+            } catch (_: Throwable) {
+                null
+            }
         }
 
         private fun openCodec(initialSeekMs: Long): Boolean {
@@ -736,6 +895,15 @@ class VideoPlaybackPool(
             codec = null
             extractor = null
             lastBitmap = null
+            reusableRotateCanvas = null
+            reusableBaseBitmap?.let { if (!it.isRecycled) it.recycle() }
+            reusableRotatedBitmap?.let { if (!it.isRecycled) it.recycle() }
+            reusableBaseBitmap = null
+            reusableRotatedBitmap = null
+            reusableYBytes = ByteArray(0)
+            reusableUBytes = ByteArray(0)
+            reusableVBytes = ByteArray(0)
+            reusablePixels = IntArray(0)
             lastDecodedPtsMs = -1L
         }
     }
@@ -800,77 +968,5 @@ class VideoPlaybackPool(
         releaseAll()
         poolScope.cancel()
     }
-
-    companion object {
-        private fun yuvImageToScaledBitmap(image: Image, rotationDeg: Int, maxSide: Int): Bitmap? {
-            return try {
-                val crop = image.cropRect
-                val srcW = crop.width().coerceAtLeast(2)
-                val srcH = crop.height().coerceAtLeast(2)
-                val planes = image.planes
-                if (planes.size < 3) return null
-
-                val step = max(1, (max(srcW, srcH) / maxSide.toFloat()).toInt().coerceAtLeast(1))
-                val outW = (srcW / step).coerceAtLeast(2)
-                val outH = (srcH / step).coerceAtLeast(2)
-
-                val yBuf = planes[0].buffer
-                val uBuf = planes[1].buffer
-                val vBuf = planes[2].buffer
-                val yRowStride = planes[0].rowStride
-                val yPixStride = planes[0].pixelStride
-                val uRowStride = planes[1].rowStride
-                val uPixStride = planes[1].pixelStride
-                val vRowStride = planes[2].rowStride
-                val vPixStride = planes[2].pixelStride
-
-                val pixels = IntArray(outW * outH)
-                var outIdx = 0
-                for (oy in 0 until outH) {
-                    val sy = crop.top + oy * step
-                    val yRowOffset = sy * yRowStride
-                    val uvY = sy shr 1
-                    val uRowOffset = uvY * uRowStride
-                    val vRowOffset = uvY * vRowStride
-
-                    for (ox in 0 until outW) {
-                        val sx = crop.left + ox * step
-                        val yIndex = yRowOffset + sx * yPixStride
-                        val uvX = sx shr 1
-                        val uIndex = uRowOffset + uvX * uPixStride
-                        val vIndex = vRowOffset + uvX * vPixStride
-
-                        val y = (yBuf.get(yIndex).toInt() and 0xFF) - 16
-                        val u = (uBuf.get(uIndex).toInt() and 0xFF) - 128
-                        val v = (vBuf.get(vIndex).toInt() and 0xFF) - 128
-
-                        val yVal = if (y < 0) 0 else y * 1192
-                        var r = (yVal + 1634 * v) shr 10
-                        var g = (yVal - 833 * v - 400 * u) shr 10
-                        var b = (yVal + 2066 * u) shr 10
-
-                        if (r < 0) r = 0 else if (r > 255) r = 255
-                        if (g < 0) g = 0 else if (g > 255) g = 255
-                        if (b < 0) b = 0 else if (b > 255) b = 255
-
-                        pixels[outIdx++] = (0xFF shl 24) or (r shl 16) or (g shl 8) or b
-                    }
-                }
-
-                val bmp = Bitmap.createBitmap(outW, outH, Bitmap.Config.ARGB_8888)
-                bmp.setPixels(pixels, 0, outW, 0, 0, outW, outH)
-
-                if (rotationDeg != 0) {
-                    val matrix = Matrix().apply { postRotate(rotationDeg.toFloat()) }
-                    val rotated = Bitmap.createBitmap(bmp, 0, 0, bmp.width, bmp.height, matrix, true)
-                    if (rotated !== bmp) bmp.recycle()
-                    rotated
-                } else {
-                    bmp
-                }
-            } catch (_: Throwable) {
-                null
-            }
-        }
-    }
 }
+

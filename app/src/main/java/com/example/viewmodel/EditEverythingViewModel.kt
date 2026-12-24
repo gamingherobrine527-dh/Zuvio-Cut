@@ -40,8 +40,9 @@ import com.example.engine.OnDeviceTtsEngine
 import com.example.engine.SegmentationEngine
 import com.example.engine.TtsVoicePreset
 import com.example.engine.VideoAudioExtractor
-import com.example.engine.VideoExporter
 import com.example.engine.VoiceRecorderController
+import com.example.export.ExportJobSpec
+import com.example.export.ExportRepository
 import com.example.model.AccountMode
 import com.example.model.AnimatedFrameConfig
 import com.example.model.AnimatedFrameStyle
@@ -266,7 +267,6 @@ class EditEverythingViewModel(application: Application) : AndroidViewModel(appli
     val captionTemplates: List<CaptionTemplatePreset> = CaptionTemplateCatalog.load(application)
     val videoTemplates: List<VideoTemplatePreset> = VideoTemplateCatalog.load(application)
     private val audioEngine = AudioPreviewEngine(viewModelScope)
-    private val videoExporter = VideoExporter(application, compositor)
     private val ttsEngine = OnDeviceTtsEngine(application)
     private val zuvioLocalRepository = ZuvioLocalRepository(
         context = application,
@@ -573,7 +573,6 @@ class EditEverythingViewModel(application: Application) : AndroidViewModel(appli
     private var playbackAnchorWallNanos: Long = 0L
     @Volatile
     private var playbackAnchorPlayheadMs: Long = 0L
-    private var exportJob: Job? = null
     private var voiceTimerJob: Job? = null
     private var aiGenJob: Job? = null
 
@@ -583,6 +582,12 @@ class EditEverythingViewModel(application: Application) : AndroidViewModel(appli
         }
         compositor.setOnNoHumanDetectedListener { message ->
             _editorState.update { it.copy(snackbarMessage = message) }
+        }
+        // Re-sync live export progress whenever the UI/ViewModel attaches or returns from background
+        viewModelScope.launch {
+            ExportRepository.exportState.collect { exportUi ->
+                _editorState.update { it.copy(exportState = exportUi) }
+            }
         }
         viewModelScope.launch {
             projectRepository.ensureStarterProjectIfEmpty()
@@ -2350,62 +2355,16 @@ class EditEverythingViewModel(application: Application) : AndroidViewModel(appli
     ) {
         val project = _editorState.value.project ?: return
         stopPlayback()
-        exportJob?.cancel()
-        exportJob = viewModelScope.launch {
-            val initMsg = if (config.audioOnly) {
-                "Preparing ${config.audioFormat.label} audio export..."
-            } else {
-                "Preparing hardware ${config.resolution.label} @ ${config.fps}fps export..."
-            }
-            _editorState.update { it.copy(exportState = ExportUiState.Exporting(0.01f, initMsg)) }
-            try {
-                if (batchSegments.isNullOrEmpty()) {
-                    val result = videoExporter.exportProject(
-                        projectTitle = project.title,
-                        timeline = project.timeline,
-                        config = config
-                    ) { progress, msg ->
-                        _editorState.update { it.copy(exportState = ExportUiState.Exporting(progress, msg)) }
-                    }
-                    preferencesRepository.incrementExportCount()
-                    _editorState.update { it.copy(exportState = ExportUiState.Completed(listOf(result))) }
-                } else {
-                    val results = mutableListOf<ExportResult>()
-                    val totalParts = batchSegments.size
-                    batchSegments.forEachIndexed { idx, seg ->
-                        val res = videoExporter.exportProject(
-                            projectTitle = project.title,
-                            timeline = project.timeline,
-                            config = config,
-                            rangeStartMs = seg.startMs,
-                            rangeEndMs = seg.endMs,
-                            fileNameSuffix = "Part${seg.partNumber}"
-                        ) { partProgress, msg ->
-                            val overall = ((idx + partProgress) / totalParts).coerceIn(0f, 1f)
-                            _editorState.update {
-                                it.copy(
-                                    exportState = ExportUiState.Exporting(
-                                        progress = overall,
-                                        statusMessage = "${seg.label} (${idx + 1}/$totalParts) • $msg"
-                                    )
-                                )
-                            }
-                        }
-                        results.add(res)
-                        preferencesRepository.incrementExportCount()
-                    }
-                    _editorState.update { it.copy(exportState = ExportUiState.Completed(results)) }
-                }
-            } catch (ce: CancellationException) {
-                // Clean user cancel via top-left ✕ button — return quietly to timeline
-                _editorState.update { it.copy(exportState = ExportUiState.Idle) }
-                throw ce
-            } catch (e: Exception) {
-                _editorState.update {
-                    it.copy(exportState = ExportUiState.Error(e.message ?: "Export failed on this device"))
-                }
-            }
-        }
+        ExportRepository.startExport(
+            context = getApplication(),
+            spec = ExportJobSpec(
+                projectTitle = project.title,
+                timeline = project.timeline,
+                config = config,
+                batchSegments = batchSegments,
+                compositor = compositor
+            )
+        )
     }
 
     // ---- Main Video Track Transitions & Break ('✕') Short-Form Segment Slicing ----
@@ -2751,9 +2710,11 @@ class EditEverythingViewModel(application: Application) : AndroidViewModel(appli
     }
 
     fun cancelOrDismissExport() {
-        exportJob?.cancel()
-        exportJob = null
-        _editorState.update { it.copy(exportState = ExportUiState.Idle) }
+        if (ExportRepository.isExporting) {
+            ExportRepository.cancelExport(getApplication())
+        } else {
+            ExportRepository.dismissCompletedOrError()
+        }
     }
 
     fun showMessage(msg: String) {
@@ -4318,8 +4279,10 @@ class EditEverythingViewModel(application: Application) : AndroidViewModel(appli
         compositor.setOnVideoFrameReadyListener(null)
         compositor.setOnNoHumanDetectedListener(null)
         com.example.engine.AudioBeatAnalyzer.clear()
-        compositor.clearCaches()
-        compositor.videoPool.shutdown()
+        if (!ExportRepository.isExporting) {
+            compositor.clearCaches()
+            compositor.videoPool.shutdown()
+        }
     }
 }
 

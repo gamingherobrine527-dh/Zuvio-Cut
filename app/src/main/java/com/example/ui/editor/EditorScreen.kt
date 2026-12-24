@@ -302,6 +302,13 @@ fun EditorScreen(
     var showRenameDialog by remember { mutableStateOf(false) }
     var showQuickTextDialog by remember { mutableStateOf(false) }
     var showExportDialog by remember { mutableStateOf(false) }
+    var isExportMinimized by remember { mutableStateOf(false) }
+    LaunchedEffect(state.exportState) {
+        if (state.exportState is ExportUiState.Idle) {
+            isExportMinimized = false
+        }
+    }
+    val shouldShowExportModal = showExportDialog || (state.exportState !is ExportUiState.Idle && !isExportMinimized)
     var showChooseCoverModal by remember { mutableStateOf(false) }
     var showFreehandDrawModal by remember { mutableStateOf(false) }
     var showAssetsHubModal by remember { mutableStateOf(false) }
@@ -326,9 +333,14 @@ fun EditorScreen(
             showAssetsHubModal -> showAssetsHubModal = false
             activeDraggableSheet != null -> activeDraggableSheet = null
             showChooseCoverModal -> showChooseCoverModal = false
-            showExportDialog || state.exportState !is ExportUiState.Idle -> {
+            shouldShowExportModal -> {
                 showExportDialog = false
-                onCancelOrDismissExport()
+                if (state.exportState is ExportUiState.Exporting) {
+                    isExportMinimized = true
+                } else {
+                    isExportMinimized = false
+                    onCancelOrDismissExport()
+                }
             }
             state.activeProGate != null -> onDismissProModal()
             state.isAiTtsStudioOpen -> onCloseAiTtsStudio()
@@ -525,10 +537,52 @@ fun EditorScreen(
                     onToggleTheme = onToggleTheme,
                     onUndo = onUndo,
                     onRedo = onRedo,
-                    onExportClick = { showExportDialog = true }
+                    onExportClick = {
+                        isExportMinimized = false
+                        showExportDialog = true
+                    }
                 )
 
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+
+                val bgExport = state.exportState
+                if (bgExport is ExportUiState.Exporting && isExportMinimized) {
+                    val pct = (bgExport.progress * 100f).toInt().coerceIn(0, 100)
+                    Surface(
+                        color = MaterialTheme.colorScheme.primaryContainer,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable {
+                                isExportMinimized = false
+                                showExportDialog = true
+                            }
+                            .testTag("background_export_banner")
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 14.dp, vertical = 8.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text(
+                                text = "Exporting in background • $pct%",
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Text(
+                                text = "View",
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                        }
+                    }
+                }
 
                 // Expandable Full-Height 4-Stem Audio & Beat Mixer OR Adaptive Portrait/Landscape Video Editor
                 if (state.isAudioMixerExpanded) {
@@ -1468,7 +1522,7 @@ fun EditorScreen(
     }
 
     // Full-Screen Pro Export Settings Screen (Hardware H.264/AAC MP4 + Audio-Only M4A/WAV + Break Batch Parts)
-    if (showExportDialog || state.exportState !is ExportUiState.Idle) {
+    if (shouldShowExportModal) {
         ExportVideoModal(
             projectTitle = project.title,
             timeline = project.timeline,
@@ -1478,14 +1532,23 @@ fun EditorScreen(
             durationMs = project.timeline.totalDurationMs,
             exportSegments = project.timeline.computeExportSegments(),
             exportState = state.exportState,
-            onStartExport = onStartExport,
+            onStartExport = { config, segments ->
+                isExportMinimized = false
+                onStartExport(config, segments)
+            },
             onCancelExport = {
                 showExportDialog = false
+                isExportMinimized = false
                 onCancelOrDismissExport()
             },
             onDismiss = {
                 showExportDialog = false
-                onCancelOrDismissExport()
+                if (state.exportState is ExportUiState.Exporting) {
+                    isExportMinimized = true
+                } else {
+                    isExportMinimized = false
+                    onCancelOrDismissExport()
+                }
             }
         )
     }
